@@ -1,0 +1,1 @@
+Vejlederaftalen vil på nuværende tidspunkt kunne findes på gruppens [Google Drev](https://drive.google.com/drive/folders/1XQpHwjNVy1y9mYj4VuIkjnxJZ-lGtEdn) under navnet [Vejlederaftale](https://docs.google.com/document/d/1JVH6de6BAqCZc6yNE2AtXxeZb8JiO0oalVDxsGCm47E/edit).
