@@ -1,5 +1,4 @@
 ## Gruppemedlemmer
-***
 ### Anders Wylardt
   * **Mail:** anni119@student.sdu.dk
   * **Telefon:** 50 43 13 19
@@ -26,7 +25,6 @@
   
   
 ## Vejleder
-***
 ### NAVN
   * **Mail:** 
   * **Telefon:** 
