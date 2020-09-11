@@ -1,1 +1,1 @@
-The collaboration agreement will currently be available on the group's [Google Drev](https://drive.google.com/drive/folders/1XQpHwjNVy1y9mYj4VuIkjnxJZ-lGtEdn) under the name [Supervisor agreement](https://docs.google.com/document/d/1JVH6de6BAqCZc6yNE2AtXxeZb8JiO0oalVDxsGCm47E/edit).
+The agreement will currently be available on the group's [Google Drev](https://drive.google.com/drive/folders/1XQpHwjNVy1y9mYj4VuIkjnxJZ-lGtEdn) under the name [Supervisor agreement](https://docs.google.com/document/d/1JVH6de6BAqCZc6yNE2AtXxeZb8JiO0oalVDxsGCm47E/edit).
