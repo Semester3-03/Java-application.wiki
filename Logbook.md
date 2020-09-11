@@ -1,21 +1,34 @@
-# Referat for d. 11/9 - 2020
-**Tidspunkt:** kl.8 - kl.
+# Summary of group meeting d. 11/9 - 2020
+**Time:** kl.8 - kl.
 
-**Tilstede:** Alle
+**Present:** Alle
 
-**Referat:** Vejledermøde kommer til at ligge om fredagen fra kl.9-10.
+**Summary:** Vejledermøde kommer til at ligge om fredagen fra kl.9-10.
+Snakkede om arbejdsfordelingen - blev ikke enig om noget på følgende tidspunkt. Gruppen prøver derfor at følge planlægningen og have projektfag om fredagen.
+Snakkede om GitHub og ZenHub, som Laust og Kas vil lave et oplæg omkring til næste gruppemøde.
+Gruppen arbejde på forventninger til vejleder.
+
+**Agenda for next group meeting:** 
+* Oplæg fra Laust og Kas
 
 
-# Referat for d. 18/9 - 2020
-**Tidspunkt:**
+# Summary of group meeting d. 18/9 - 2020
+**Time:** kl.8 - kl.
 
-**Tilstede:**
+**Present:** 
 
-**Referat:**
+**Summary:** 
 
-# Referat for d. 25/9 - 2020
-**Tidspunkt:**
+**Agenda for next group meeting:** 
+* 
 
-**Tilstede:**
+# Summary of group meeting d. 25/9 - 2020
+**Time:** kl.8 - kl.
 
-**Referat:**
+**Present:**
+
+**Summary:** 
+
+**Agenda for next group meeting:** 
+* 
+
