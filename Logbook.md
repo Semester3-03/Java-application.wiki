@@ -15,7 +15,7 @@
 
 
 # Summary of group meeting d. 18/9 - 2020
-**Time:** kl.8 - kl.
+**Time:** kl.8:30 - kl.
 
 **Present:** 
 
