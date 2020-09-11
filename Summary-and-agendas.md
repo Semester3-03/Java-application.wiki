@@ -1,24 +1,24 @@
-# Referat for vejledermøde
+# Summarys for supervisor meeting
 
-## Referat af vejledermøde - 11/9 - 2020
+## Summary of supervisor meeting - 11/9 - 2020
 
 
-**Dagsorden:**
+**Agenda:**
 * 
 
 ***
 
-## Referat af vejledermøde - 18/9 - 2020
+## Summary of supervisor meeting - 18/9 - 2020
 
 
-**Dagsorden:**
+**Agenda:**
 * 
 
 ***
 
-## Referat af vejledermøde - 25/9 - 2020
+## Summary of supervisor meeting - 25/9 - 2020
 
 
-**Dagsorden:**
+**Agenda:**
 * 
 ***
