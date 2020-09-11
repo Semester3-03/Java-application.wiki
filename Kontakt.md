@@ -24,6 +24,6 @@
   * **Phone:** 20 82 34 97
   
   
-## Vejleder
+## Supervisor
 ### Parisa Niloofar
   * **Mail:** parni@mmmi.sdu.dk
