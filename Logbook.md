@@ -22,7 +22,7 @@
 **Summary:** 
 
 **Agenda for next group meeting:** 
-* 
+*   
 
 # Summary of group meeting d. 25/9 - 2020
 **Time:** kl.8:30 - kl.
@@ -32,5 +32,5 @@
 **Summary:** 
 
 **Agenda for next group meeting:** 
-* 
+*   
 
