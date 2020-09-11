@@ -4,7 +4,9 @@
 
 
 **Agenda:**
-* 
+* Få underskrevet vejlederaftale
+* Introducering
+* Vejleders dagsorden
 
 ***
 
