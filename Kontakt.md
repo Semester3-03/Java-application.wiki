@@ -26,5 +26,5 @@
   
 ## Vejleder
 ### Parisa Niloofar
-  * **Mail:** 
+  * **Mail:** parni@mmmi.sdu.dk
   * **Telefon:** 
