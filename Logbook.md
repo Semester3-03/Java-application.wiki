@@ -6,8 +6,8 @@
 **Summary:** Vejledermøde kommer til at ligge om fredagen fra kl.9-10.
 Snakkede om arbejdsfordelingen - blev ikke enig om noget på følgende tidspunkt. Gruppen prøver derfor at følge planlægningen og have projektfag om fredagen.
 Snakkede om GitHub og ZenHub, som Laust og Kas vil lave et oplæg omkring til næste gruppemøde.
-Gruppen arbejde på forventninger til vejleder og fik lavet en vejlederaftale.
-
+Gruppen arbejde på forventninger til vejleder og fik lavet en vejlederaftale. Vejlederaftalen vil blive printet ud til 
+Gruppen arbejde på Samarbejdsaftalen - 
 
 **Agenda for next group meeting:** 
 * Oplæg fra Laust og Kas
