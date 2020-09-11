@@ -1,9 +1,9 @@
-# Velkommen
+# Welkommen
 
-Velkommen til gruppe 3 Software Teknologi tredje semesterprojekt. Du kan via denne wiki finde information omkring projektets forløb via logbøger, referater fra vejledermøder og næste mødes dagsorden.
+Welcome to group 3 Software Technology third semester project. Via this wiki you can find information about the project's progress via logbooks and summary from supervisor meetings.
 
-Faste dokumenter som [[samarbejdsaftale|Samarbejdsaftale]] og [[vejlederaftale|Vejlederaftale]] er tilgængelig her efter de er blevet godkendt.
+Fixed documents such as [[Cooperation agreement|Cooperation agreement]] and [[Supervisor agreement|Supervisor agreement]] are available here after they have been approved.
 
-## Her kan der tilgås følgende emner:
+## The following topics can be accessed here:
 ### [[Logbook|Logbook]]
-### [[Summary og agendas|Summary og agendas]]
+### [[Summary and agendas|Summary and agendas]]
