@@ -1,9 +1,9 @@
-## Generelt
-* [[Velkommen|Home]]
+## General
+* [[Welkommen|Home]]
 * [[Kontakt|Kontakt]]
-* [[Samarbejdsaftale|Samarbejdsaftale]]
-* [[Vejlederaftale|Vejlederaftale]]
+* [[Cooperation agreement|Cooperation agreement]]
+* [[Supervisor agreement|Supervisor agreement]]
 * [Rapport]("Latex")
-## Til vejleder
+## To the supervisor
 * [[Logbook|Logbook]]
 * [[Summary and agendas|Summary and agendas]]
