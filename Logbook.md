@@ -1,5 +1,5 @@
 # Summary of group meeting d. 11/9 - 2020
-**Time:** kl.8 - kl.
+**Time:** kl.8 - kl.11:30
 
 **Present:** Alle
 
