@@ -5,5 +5,5 @@
 * [[Vejlederaftale|Vejlederaftale]]
 * [Rapport]("Latex")
 ## Til vejleder
-* [[Logbog|Logbog]]
-* [[Referater og dagsordener|Referater og dagsordener]]
+* [[Logbook|Logbook]]
+* [[Summary and agendas|Summary and agendas]]
