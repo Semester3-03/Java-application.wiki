@@ -1,9 +1,10 @@
 # Referat for d. 11/9 - 2020
-**Tidspunkt:**
+**Tidspunkt:** kl.8 - kl.
 
-**Tilstede:**
+**Tilstede:** Alle
 
-**Referat:**
+**Referat:** Vejledermøde kommer til at ligge om fredagen fra kl.9-10.
+
 
 # Referat for d. 18/9 - 2020
 **Tidspunkt:**
