@@ -1,4 +1,4 @@
-# Welkommen
+# Welcome
 
 Welcome to group 3 Software Technology third semester project. Via this wiki you can find information about the project's progress via logbooks and summary from supervisor meetings.
 
