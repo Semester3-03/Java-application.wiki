@@ -15,6 +15,11 @@ Gruppen arbejde på:
 **Agenda for next group meeting:** 
 * Oplæg fra Laust og Kas
 
+**Notes:**
+* Project foundation draft is due on October 2nd
+* Deadline for completing the project review is October 9th
+* Final Project Foundation is due on October 18th
+
 
 # Summary of group meeting d. 18/9 - 2020
 **Time:** kl.8:30 - kl.
