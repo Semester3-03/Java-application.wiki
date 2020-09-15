@@ -6,4 +6,3 @@
 ## To the supervisor
 * [[Logbook|Logbook]]
 * [[Summary and agendas|Summary and agendas]]
-[[kontakt|Kontakt]]
