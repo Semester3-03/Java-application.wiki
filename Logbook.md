@@ -22,7 +22,7 @@ Gruppen arbejde på:
 
 
 # Summary of group meeting d. 18/9 - 2020
-**Time:** kl.8:30 - kl.
+**Time:** kl.8:30 - kl.15.00
 
 **Present:** Anders, Christopher, Laust, Teis, Nichlas
 
