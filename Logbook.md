@@ -24,12 +24,15 @@ Gruppen arbejde på:
 # Summary of group meeting d. 18/9 - 2020
 **Time:** kl.8:30 - kl.
 
-**Present:** 
+**Present:** Anders, Christopher, Laust, Teis, Nichlas
 
 **Summary:** 
+* Vejledermøde med Parisa fra 09.00-09.35. Hun kunne ikke svare på alle spørgsmål, men ville følge op. Ydermere vil hun gerne modtage fremtidige spørgsmål senest 2 dage før mødet, så hun har mulighed for at få svar fra andre. Vejlederaftalen blev fremsendt og diskurteres til næste møde.
+* Parisa foreslog at vi laver en timeline, så vi kan holde hinanden op på selv valgte deadlines, samt at hun kan hjælpe os med at overholde den samlede tidsfrist.
+* Gruppen startede på Project Foundation Draft i Overleaf og udvalgte punkter at skrive om. Der skal fortsættes på dette i næste uge, inden aflevering d. 2. oktober.
 
 **Agenda for next group meeting:** 
-*   
+*   Oplæg om Git/Zen fra Laust og Kas
 
 # Summary of group meeting d. 25/9 - 2020
 **Time:** kl.8:30 - kl.
