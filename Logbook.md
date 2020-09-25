@@ -44,3 +44,22 @@ Gruppen arbejde på:
 **Agenda for next group meeting:** 
 *   
 
+# Summary of group meeting d.  - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:**
+
+**Summary:** 
+
+**Agenda for next group meeting:** 
+*   
+
+# Summary of group meeting d.  - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:**
+
+**Summary:** 
+
+**Agenda for next group meeting:** 
+*   
