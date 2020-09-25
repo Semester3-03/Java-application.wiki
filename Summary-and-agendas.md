@@ -15,7 +15,7 @@
 - Mangler kun at tilføje 'Find batch data' til Use case tabellen, fra funktionelle krav.
 - Undersøg igen, om der ikke er nogle relevante løsninger (OPCUA) - ellers fjernes emnet.
 - Skriv mere på metoder.
-- Skriv mere om tidsplanlægning under projekt organisationen. 
+- Skriv mere om tidsplanlægning under 'projekt organization'. 
 - Skriv om interface under 'Deliverables'
 - Hvad er vores motivation og udfordringer ved dette projekt?
 
