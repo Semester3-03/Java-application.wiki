@@ -43,6 +43,7 @@ Gruppen arbejde på:
 * Gruppen snakkede om forslaget og arbejdet fra sidste møde.
 * Lise er up-to-speed.
 * Udsætter oplægget om Git/Zen Hub til det bliver relevant.
+* Snakkede om der skulle tilføjes et opslags felt - for at kunne forklarer begreber, osv.
 
 **Agenda for next group meeting:** 
 *   
