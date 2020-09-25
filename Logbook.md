@@ -49,7 +49,7 @@ Gruppen arbejde på:
 * Gruppen har besluttet, at forkortelser skrives på følgende måde: fulde navn (forkortelse).
 
 **Agenda for next group meeting:** 
-*   
+* Working in the Lab with the simulator.
 
 # Summary of group meeting d.  - 2020
 **Time:** kl.8:30 - kl.
