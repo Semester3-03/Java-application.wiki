@@ -41,7 +41,7 @@ Gruppen arbejde på:
 
 **Summary:** 
 * Gruppen snakkede om forslaget og arbejdet fra sidste møde.
-* Lise er up-to-speed.
+* Lise blev opdateret på gruppens arbejde i forrige uge.
 * Udsætter oplægget om Git/Zen Hub til det bliver relevant.
 * Snakkede om der skulle tilføjes et opslags felt - for at kunne forklarer begreber, osv.
 * Iterations og sprint planlægning.
