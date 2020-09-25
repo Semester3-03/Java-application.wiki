@@ -40,7 +40,9 @@ Gruppen arbejde på:
 **Present:** Alle
 
 **Summary:** 
-
+* Gruppen snakkede om forslaget og arbejdet fra sidste møde.
+* Lise er up-to-speed.
+* Udsætter oplægget om Git/Zen Hub til det bliver relevant.
 
 **Agenda for next group meeting:** 
 *   
