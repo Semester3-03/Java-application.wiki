@@ -46,6 +46,7 @@ Gruppen arbejde på:
 * Snakkede om der skulle tilføjes et opslags felt - for at kunne forklarer begreber, osv.
 * Iterations og sprint planlægning.
 * Gruppen fortsatte arbejdet med projekt forslaget.
+* Gruppen har besluttet, at forkortelser skrives på følgende måde: __fulde navn__ (forkortelse).
 
 **Agenda for next group meeting:** 
 *   
