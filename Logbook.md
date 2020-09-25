@@ -35,7 +35,7 @@ Gruppen arbejde på:
 *   Oplæg om Git/Zen fra Laust og Kas
 
 # Summary of group meeting d. 25/9 - 2020
-**Time:** kl.8:30 - kl.
+**Time:** kl.8:30 - kl.14:30
 
 **Present:** Alle
 
