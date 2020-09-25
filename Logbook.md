@@ -45,6 +45,7 @@ Gruppen arbejde på:
 * Udsætter oplægget om Git/Zen Hub til det bliver relevant.
 * Snakkede om der skulle tilføjes et opslags felt - for at kunne forklarer begreber, osv.
 * Iterations og sprint planlægning.
+* Gruppen fortsatte arbejdet med projekt forslaget.
 
 **Agenda for next group meeting:** 
 *   
