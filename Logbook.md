@@ -51,12 +51,14 @@ Gruppen arbejde på:
 **Agenda for next group meeting:** 
 * Working in the Lab with the simulator (fra kl.11 - 12).
 
-# Summary of group meeting d.  - 2020
+# Summary of group meeting d. 2/10 - 2020
 **Time:** kl.8:30 - kl.
 
-**Present:**
+**Present:** Alle
 
 **Summary:** 
+* Gruppen arbejdede med Beer simulator fra kl. 11 - 12.
+
 
 **Agenda for next group meeting:** 
 *   
