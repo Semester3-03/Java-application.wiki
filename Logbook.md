@@ -64,6 +64,7 @@ Pause: kl. for at nå hjem efter møde på uni.
 Fra Simulatoren ved vi nu:
 * MachSpeed er tilsvarende products per minute.
 * CurMachSpeed er ikke tilsvarende MachSpeed.
+* Refill sker på alt inventory (der er ikke meget down time).
 
 **Agenda for next group meeting:** 
 *   
