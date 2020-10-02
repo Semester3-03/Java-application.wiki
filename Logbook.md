@@ -54,12 +54,13 @@ Gruppen arbejde på:
 # Summary of group meeting d. 2/10 - 2020
 **Time:** kl.8:30 - kl.
 Pause: kl. 10 - 11 for at mødes på uni.
-Pause: kl. for at nå hjem efter møde på uni.
+Pause: kl. 12 - 14 for at nå hjem efter møde på uni.
  
 **Present:** Alle
 
 **Summary:** 
 * Gruppen arbejdede med Beer simulator fra kl. 11 - 12.
+* Efter kl. 14 gik gruppen i gang med at lave review for gruppe 2.
 
 Fra Simulatoren ved vi nu:
 * MachSpeed er tilsvarende products per minute.
