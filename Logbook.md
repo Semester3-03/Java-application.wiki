@@ -53,7 +53,9 @@ Gruppen arbejde på:
 
 # Summary of group meeting d. 2/10 - 2020
 **Time:** kl.8:30 - kl.
-
+Pause: kl. 10 - 11 for at mødes på uni.
+Pause: kl. for at nå hjem efter møde på uni.
+ 
 **Present:** Alle
 
 **Summary:** 
