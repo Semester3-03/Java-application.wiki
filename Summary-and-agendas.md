@@ -23,18 +23,23 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 
 **Forslag skal afleveres fredag d. 2/10 midnat (kl.23:59)**
 
-
 **Agenda:**
 * Diskuter vores fundene krav.
 
-***
-
 ## Summary of supervisor meeting - 2/10 - 2020
+- Send inception dokumentet til de andre grupper (HUSK at CC Parisa (behøver kun at CC vejleder af egen gruppe)) og aftal et møde med review grupperne inden fredag d. 9/10.
+- Der er ikke en karakter. Det er bare for at hjælpe og derefter forbedre ud fra feedback.  
+- Vi skal selv stå for at organisere review møderne.
+- Vi vælger selv, hvor mange skal med til møde - f.eks. kan alle møde op og kun to fra gruppen snakker.
+- Parisa vil ikke være med til møderne.
+- Parisa laver eget review og sender det til os inden fredag d. 9/10.
 
+* ALT skal være indenfor de 10 sider (gælder forside, bilag, litteraturliste, osv.).
+* Giver det endelige review inden d. 9/10.
 
 **Agenda:**
 * Your thoughts on our draft (if any)
-* Answers to our questions
+* Answers to our questions:
 > What is the deadline on delivering the reviews to the other groups
 > What criterias is the foundation document graded on?
 > And does the grading count in any way towards our final grade on the complete project?
