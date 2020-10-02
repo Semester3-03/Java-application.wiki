@@ -52,7 +52,7 @@ Gruppen arbejde på:
 * Working in the Lab with the simulator (fra kl.11 - 12).
 
 # Summary of group meeting d. 2/10 - 2020
-**Time:** kl.8:30 - kl.
+**Time:** kl.8:30 - kl. 16
 Pause: kl. 10 - 11 for at mødes på uni.
 Pause: kl. 12 - 14 for at nå hjem efter møde på uni.
  
