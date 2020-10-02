@@ -33,7 +33,7 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 
 
 **Agenda:**
-* * Your thoughts on our draft (if any)
+* Your thoughts on our draft (if any)
 * Answers to our questions
 > What is the deadline on delivering the reviews to the other groups
 > What criterias is the foundation document graded on?
