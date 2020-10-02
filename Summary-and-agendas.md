@@ -23,8 +23,16 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 
 **Forslag skal afleveres fredag d. 2/10 midnat (kl.23:59)**
 
+
 **Agenda:**
-* Diskuter de krav vi har fundet.
+* Your thoughts on our draft (if any)
+* Answers to our questions
+> What is the deadline on delivering the reviews to the other groups
+> What criterias is the foundation document graded on?
+> And does the grading count in any way towards our final grade on the complete project?
+> Do we have to organize the meeting with the other groups ourselves or are you going to organize something?
+> Do all group members have to attend the review meeting?
+* New questions (if any)
 
 ***
 
