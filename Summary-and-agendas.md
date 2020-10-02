@@ -26,13 +26,17 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 **Agenda:**
 * Diskuter vores fundene krav.
 
-## Summary of supervisor meeting - 2/10 - 2020
+***
+
+## Summary of supervisor meeting - 2/10 - 2020 kl. 9
 - Send inception dokumentet til de andre grupper (HUSK at CC Parisa (behøver kun at CC vejleder af egen gruppe)) og aftal et møde med review grupperne inden fredag d. 9/10.
 - Der er ikke en karakter. Det er bare for at hjælpe og derefter forbedre ud fra feedback.  
 - Vi skal selv stå for at organisere review møderne.
 - Vi vælger selv, hvor mange skal med til møde - f.eks. kan alle møde op og kun to fra gruppen snakker.
 - Parisa vil ikke være med til møderne.
 - Parisa laver eget review og sender det til os inden fredag d. 9/10.
+
+- Dokumentet skal også uploades til Blackboard.
 
 * ALT skal være indenfor de 10 sider (gælder forside, bilag, litteraturliste, osv.).
 * Giver det endelige review inden d. 9/10.
@@ -47,7 +51,9 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 > Do all group members have to attend the review meeting?
 * New questions (if any)
 
-## Summary of supervisor meeting -  - 2020
+***
+
+## Summary of supervisor meeting - 8/10 - 2020 kl. 13
 
 
 **Agenda:**
