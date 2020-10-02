@@ -25,7 +25,15 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 
 
 **Agenda:**
-* Your thoughts on our draft (if any)
+* Diskuter vores fundene krav.
+
+***
+
+## Summary of supervisor meeting - 2/10 - 2020
+
+
+**Agenda:**
+* * Your thoughts on our draft (if any)
 * Answers to our questions
 > What is the deadline on delivering the reviews to the other groups
 > What criterias is the foundation document graded on?
@@ -33,15 +41,6 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 > Do we have to organize the meeting with the other groups ourselves or are you going to organize something?
 > Do all group members have to attend the review meeting?
 * New questions (if any)
-
-***
-
-## Summary of supervisor meeting -  - 2020
-
-
-**Agenda:**
-* 
-***
 
 ## Summary of supervisor meeting -  - 2020
 
