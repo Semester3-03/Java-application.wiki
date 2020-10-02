@@ -61,6 +61,9 @@ Pause: kl. for at nå hjem efter møde på uni.
 **Summary:** 
 * Gruppen arbejdede med Beer simulator fra kl. 11 - 12.
 
+Fra Simulatoren ved vi nu:
+* MachSpeed er tilsvarende products per minute.
+* CurMachSpeed er ikke tilsvarende MachSpeed.
 
 **Agenda for next group meeting:** 
 *   
