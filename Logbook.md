@@ -70,6 +70,17 @@ Fra Simulatoren ved vi nu:
 **Agenda for next group meeting:** 
 *   
 
+# Summary of group meeting d. 5/10 - 2020
+**Time:** kl.14:15 - kl.15:30
+
+**Present:** Alle
+
+**Summary:** 
+Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.  
+
+***
+
+
 # Summary of group meeting d.  - 2020
 **Time:** kl.8:30 - kl.
 
@@ -79,3 +90,17 @@ Fra Simulatoren ved vi nu:
 
 **Agenda for next group meeting:** 
 *   
+
+***
+
+# Summary of group meeting d.  - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:**
+
+**Summary:** 
+
+**Agenda for next group meeting:** 
+*   
+
+***
