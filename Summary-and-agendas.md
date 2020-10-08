@@ -53,11 +53,28 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 
 ***
 
-## Summary of supervisor meeting - 8/10 - 2020 kl. 13
+## Summary of supervisor meeting - 8/10 - 2020 kl. 13 - 13:30
+Parisa gav feedback af inception dokumentet - Feedback kan findes her:
+https://docs.google.com/document/d/1_XSMkcr3yhYHaSFOQFJZhpWCr2hufIWoehPpc80hF0Y/edit
 
+Aftalte næste møde: 21/10 kl.10
 
 **Agenda:**
 * Review of inception dokument
+***
+
+## Summary of supervisor meeting - 21/10 - 2020 kl.10
+
+
+**Agenda:**
+* 
+***
+
+## Summary of supervisor meeting -  - 2020
+
+
+**Agenda:**
+* 
 ***
 
 ## Summary of supervisor meeting -  - 2020
