@@ -57,7 +57,7 @@ Læs på dokumenterne for semesterprojektet, hvis vi søger efter information og
 
 
 **Agenda:**
-* 
+* Review of inception dokument
 ***
 
 ## Summary of supervisor meeting -  - 2020
