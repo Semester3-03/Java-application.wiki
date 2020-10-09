@@ -84,6 +84,14 @@ Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.
 # Summary of group meeting d. 9/10 - 2020
 **Time:** kl.8:30 - kl.
 
+**Agenda:** 
+* 8:30 Hvordan skal vi arbejde over ferien, hvis i det hele taget.
+* Aftal omkring TA
+* Evaluer gruppen og arbejdet indtil videre.
+* Skriv feedback til gruppe 4
+* Begynd rettelser i vores dokument
+* 14:30 Feedbackmøde med gruppe 4
+
 **Present:** Alle
 
 **Summary:** 
