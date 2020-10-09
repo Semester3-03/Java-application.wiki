@@ -1,85 +1,38 @@
-# Summary of group meeting d. 11/9 - 2020
-**Time:** kl.8 - kl.11:30
+# Summary of group meeting d.  - 2020
+**Time:** kl.8:30 - kl.
 
-**Present:** Alle
-
-**Summary:** 
-* Vejledermøde kommer til at ligge om fredagen fra kl.9-10.  
-* Snakkede om arbejdsfordelingen - blev ikke enig om noget på følgende tidspunkt. Gruppen prøver derfor at følge planlægningen og have projektdag om fredagen.  
-* Snakkede om GitHub og ZenHub, som Laust og Kas vil lave et oplæg omkring til næste gruppemøde.  
-Gruppen arbejde på:
-* forventninger til vejleder og fik lavet en vejlederaftale. Vejlederaftalen vil blive printet ud til første vejledermøde.  
-* Samarbejdsaftalen - blev færdiggjort.  
-* Scrum og Unified Process.
-
-**Agenda for next group meeting:** 
-* Oplæg fra Laust og Kas
-
-**Notes:**
-* Project foundation draft is due on October 2nd
-* Deadline for completing the project review is October 9th
-* Final Project Foundation is due on October 18th
-
-
-# Summary of group meeting d. 18/9 - 2020
-**Time:** kl.8:30 - kl.15.00
-
-**Present:** Anders, Christopher, Laust, Teis, Nichlas
+**Present:**
 
 **Summary:** 
-* Vejledermøde med Parisa fra 09.00-09.35. Hun kunne ikke svare på alle spørgsmål, men ville følge op. Ydermere vil hun gerne modtage fremtidige spørgsmål senest 2 dage før mødet, så hun har mulighed for at få svar fra andre. Vejlederaftalen blev fremsendt og diskurteres til næste møde.
-* Parisa foreslog at vi laver en timeline, så vi kan holde hinanden op på selv valgte deadlines, samt at hun kan hjælpe os med at overholde den samlede tidsfrist.
-* Gruppen startede på Project Foundation Draft i Overleaf og udvalgte punkter at skrive om. Der skal fortsættes på dette i næste uge, inden aflevering d. 2. oktober.
-
-**Agenda for next group meeting:** 
-*   Oplæg om Git/Zen fra Laust og Kas
-
-# Summary of group meeting d. 25/9 - 2020
-**Time:** kl.8:30 - kl.14:30
-
-**Present:** Alle
-
-**Summary:** 
-* Gruppen snakkede om forslaget og arbejdet fra sidste møde.
-* Lise blev opdateret på gruppens arbejde i forrige uge.
-* Udsætter oplægget om Git/Zen Hub til det bliver relevant.
-* Snakkede om der skulle tilføjes et opslags felt - for at kunne forklarer begreber, osv.
-* Iterations og sprint planlægning.
-* Gruppen fortsatte arbejdet med projekt forslaget.
-* Gruppen har besluttet, at forkortelser skrives på følgende måde: fulde navn (forkortelse).
-
-**Agenda for next group meeting:** 
-* Working in the Lab with the simulator (fra kl.11 - 12).
-
-# Summary of group meeting d. 2/10 - 2020
-**Time:** kl.8:30 - kl. 16
-Pause: kl. 10 - 11 for at mødes på uni.
-Pause: kl. 12 - 14 for at nå hjem efter møde på uni.
- 
-**Present:** Alle
-
-**Summary:** 
-* Gruppen arbejdede med Beer simulator fra kl. 11 - 12.
-* Efter kl. 14 gik gruppen i gang med at lave review for gruppe 2.
-
-Fra Simulatoren ved vi nu:
-* MachSpeed er tilsvarende products per minute.
-* CurMachSpeed er ikke tilsvarende MachSpeed.
-* Refill sker på alt inventory (der er ikke meget down time).
 
 **Agenda for next group meeting:** 
 *   
 
-# Summary of group meeting d. 5/10 - 2020
-**Time:** kl.14:15 - kl.15:30
+***
 
-**Present:** Alle
+# Summary of group meeting d.  - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:**
 
 **Summary:** 
-Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.  
+
+**Agenda for next group meeting:** 
+*   
 
 ***
 
+# Summary of group meeting d.  - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:**
+
+**Summary:** 
+
+**Agenda for next group meeting:** 
+*   
+
+***
 
 # Summary of group meeting d. 9/10 - 2020
 **Time:** kl.8:30 - kl.
@@ -112,14 +65,87 @@ Afholdt review møde med gruppe 4 - kl. 13:35.
 
 ***
 
-# Summary of group meeting d.  - 2020
-**Time:** kl.8:30 - kl.
+# Summary of group meeting d. 5/10 - 2020
+**Time:** kl.14:15 - kl.15:30
 
-**Present:**
+**Present:** Alle
 
 **Summary:** 
+Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.  
+
+***
+
+# Summary of group meeting d. 2/10 - 2020
+**Time:** kl.8:30 - kl. 16
+Pause: kl. 10 - 11 for at mødes på uni.
+Pause: kl. 12 - 14 for at nå hjem efter møde på uni.
+ 
+**Present:** Alle
+
+**Summary:** 
+* Gruppen arbejdede med Beer simulator fra kl. 11 - 12.
+* Efter kl. 14 gik gruppen i gang med at lave review for gruppe 2.
+
+Fra Simulatoren ved vi nu:
+* MachSpeed er tilsvarende products per minute.
+* CurMachSpeed er ikke tilsvarende MachSpeed.
+* Refill sker på alt inventory (der er ikke meget down time).
 
 **Agenda for next group meeting:** 
 *   
 
 ***
+
+# Summary of group meeting d. 25/9 - 2020
+**Time:** kl.8:30 - kl.14:30
+
+**Present:** Alle
+
+**Summary:** 
+* Gruppen snakkede om forslaget og arbejdet fra sidste møde.
+* Lise blev opdateret på gruppens arbejde i forrige uge.
+* Udsætter oplægget om Git/Zen Hub til det bliver relevant.
+* Snakkede om der skulle tilføjes et opslags felt - for at kunne forklarer begreber, osv.
+* Iterations og sprint planlægning.
+* Gruppen fortsatte arbejdet med projekt forslaget.
+* Gruppen har besluttet, at forkortelser skrives på følgende måde: fulde navn (forkortelse).
+
+**Agenda for next group meeting:** 
+* Working in the Lab with the simulator (fra kl.11 - 12).
+***
+
+# Summary of group meeting d. 18/9 - 2020
+**Time:** kl.8:30 - kl.15.00
+
+**Present:** Anders, Christopher, Laust, Teis, Nichlas
+
+**Summary:** 
+* Vejledermøde med Parisa fra 09.00-09.35. Hun kunne ikke svare på alle spørgsmål, men ville følge op. Ydermere vil hun gerne modtage fremtidige spørgsmål senest 2 dage før mødet, så hun har mulighed for at få svar fra andre. Vejlederaftalen blev fremsendt og diskurteres til næste møde.
+* Parisa foreslog at vi laver en timeline, så vi kan holde hinanden op på selv valgte deadlines, samt at hun kan hjælpe os med at overholde den samlede tidsfrist.
+* Gruppen startede på Project Foundation Draft i Overleaf og udvalgte punkter at skrive om. Der skal fortsættes på dette i næste uge, inden aflevering d. 2. oktober.
+
+**Agenda for next group meeting:** 
+*   Oplæg om Git/Zen fra Laust og Kas
+***
+
+# Summary of group meeting d. 11/9 - 2020
+**Time:** kl.8 - kl.11:30
+
+**Present:** Alle
+
+**Summary:** 
+* Vejledermøde kommer til at ligge om fredagen fra kl.9-10.  
+* Snakkede om arbejdsfordelingen - blev ikke enig om noget på følgende tidspunkt. Gruppen prøver derfor at følge planlægningen og have projektdag om fredagen.  
+* Snakkede om GitHub og ZenHub, som Laust og Kas vil lave et oplæg omkring til næste gruppemøde.  
+Gruppen arbejde på:
+* forventninger til vejleder og fik lavet en vejlederaftale. Vejlederaftalen vil blive printet ud til første vejledermøde.  
+* Samarbejdsaftalen - blev færdiggjort.  
+* Scrum og Unified Process.
+
+**Agenda for next group meeting:** 
+* Oplæg fra Laust og Kas
+
+**Notes:**
+* Project foundation draft is due on October 2nd
+* Deadline for completing the project review is October 9th
+* Final Project Foundation is due on October 18th
