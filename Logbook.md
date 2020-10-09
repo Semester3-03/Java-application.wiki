@@ -95,7 +95,7 @@ Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.
 **Present:** Alle
 
 **Summary:** 
-Aftalt næste møde - for at arbejde på TA og færdiggørelse af inceptionsdokumentet.
+Aftalt næste møde - for at arbejde på TA og færdiggørelse af inceptionsdokumentet.  
 Arbejde på review af gruppe 4.  
 Snakkede om hvordan vi vil benytte Docker - microservices architecture.   
 Snakkede om det tilsendte review fra gruppe 3.  
