@@ -96,12 +96,13 @@ Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.
 
 **Summary:** 
 Aftalt næste møde - for at arbejde på TA og færdiggørelse af inceptionsdokumentet.
+Arbejde på review af gruppe 4.  
+Snakkede om hvordan vi vil benytte Docker - microservices architecture.   
+Snakkede om det tilsendte review fra gruppe 3.  
+
 Evaluerede gruppearbejdet - og blev enig om: 
 * Mindre Tant og fjas
 * Bedre til at lade hinanden snakke
-Arbejde på review af gruppe 4.
-Snakkede om hvordan vi vil benytte Docker - microservices architecture. 
-Snakkede om det tilsendte review fra gruppe 3.
 
 **Agenda for next group meeting:** 
 * Aftalt næste møde d. 15/10 kl.9 
