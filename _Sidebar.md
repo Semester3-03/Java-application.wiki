@@ -1,5 +1,5 @@
 ## General
-* [[Welkommen|Home]]
+* [[Welcome|Home]]
 * [[Cooperation agreement|Cooperation agreement]]
 * [[Supervisor agreement|Supervisor agreement]]
 * [Rapport]("Latex")
