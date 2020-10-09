@@ -99,6 +99,7 @@ Aftalt næste møde - for at arbejde på TA og færdiggørelse af inceptionsdoku
 Evaluerede gruppearbejdet - og blev enig om: 
 * Mindre Tant og fjas
 * Bedre til at lade hinanden snakke
+Arbejde på review af gruppe 4.
 
 **Agenda for next group meeting:** 
 * Aftalt næste møde d. 15/10 kl.9 
