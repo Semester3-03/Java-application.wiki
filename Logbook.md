@@ -1,4 +1,4 @@
-# Summary of group meeting d.  - 2020
+# Summary of group meeting on  - 2020
 **Time:** kl.8:30 - kl.
 
 **Present:**
@@ -10,31 +10,7 @@
 
 ***
 
-# Summary of group meeting d.  - 2020
-**Time:** kl.8:30 - kl.
-
-**Present:**
-
-**Summary:** 
-
-**Agenda for next group meeting:** 
-*   
-
-***
-
-# Summary of group meeting d.  - 2020
-**Time:** kl.8:30 - kl.
-
-**Present:**
-
-**Summary:** 
-
-**Agenda for next group meeting:** 
-*   
-
-***
-
-# Summary of group meeting d. 9/10 - 2020
+# Summary of group meeting on 9/10 - 2020
 **Time:** kl.8:30 - kl.
 
 **Agenda:** 
@@ -65,7 +41,7 @@ Afholdt review møde med gruppe 4 - kl. 14.
 
 ***
 
-# Summary of group meeting d. 5/10 - 2020
+# Summary of group meeting on 5/10 - 2020
 **Time:** kl.14:15 - kl.15:30
 
 **Present:** Alle
@@ -75,7 +51,7 @@ Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.
 
 ***
 
-# Summary of group meeting d. 2/10 - 2020
+# Summary of group meeting on 2/10 - 2020
 **Time:** kl.8:30 - kl. 16
 Pause: kl. 10 - 11 for at mødes på uni.
 Pause: kl. 12 - 14 for at nå hjem efter møde på uni.
@@ -96,7 +72,7 @@ Fra Simulatoren ved vi nu:
 
 ***
 
-# Summary of group meeting d. 25/9 - 2020
+# Summary of group meeting on 25/9 - 2020
 **Time:** kl.8:30 - kl.14:30
 
 **Present:** Alle
@@ -114,7 +90,7 @@ Fra Simulatoren ved vi nu:
 * Working in the Lab with the simulator (fra kl.11 - 12).
 ***
 
-# Summary of group meeting d. 18/9 - 2020
+# Summary of group meeting on 18/9 - 2020
 **Time:** kl.8:30 - kl.15.00
 
 **Present:** Anders, Christopher, Laust, Teis, Nichlas
@@ -128,7 +104,7 @@ Fra Simulatoren ved vi nu:
 *   Oplæg om Git/Zen fra Laust og Kas
 ***
 
-# Summary of group meeting d. 11/9 - 2020
+# Summary of group meeting on 11/9 - 2020
 **Time:** kl.8 - kl.11:30
 
 **Present:** Alle
