@@ -89,8 +89,8 @@ Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.
 **Summary:** 
 Aftalt næste møde - for at arbejde på TA og færdiggørelse af inceptionsdokumentet.
 Evaluerede gruppearbejdet - og blev enig om: 
-> Mindre Tant og fjas
-> Bedre til at lade hinanden snakke
+* Mindre Tant og fjas
+* Bedre til at lade hinanden snakke
 
 **Agenda for next group meeting:** 
 * Aftalt næste møde d. 15/10 kl.9 
