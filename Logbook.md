@@ -1,5 +1,5 @@
 # Summary of group meeting on  - 2020
-**Time:** kl.8:30 - kl.15
+**Time:** kl.8:30 - kl.
 
 **Present:**
 
@@ -11,7 +11,7 @@
 ***
 
 # Summary of group meeting on 9/10 - 2020
-**Time:** kl.8:30 - kl.
+**Time:** kl.8:30 - kl.15
 
 **Agenda:** 
 * 8:30 Hvordan skal vi arbejde over ferien, hvis i det hele taget.
