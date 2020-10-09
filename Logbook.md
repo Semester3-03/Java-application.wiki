@@ -81,15 +81,19 @@ Møde med gruppe 2 for at gennemgå review af hinandens dokumenter.
 ***
 
 
-# Summary of group meeting d.  - 2020
+# Summary of group meeting d. 9/10 - 2020
 **Time:** kl.8:30 - kl.
 
-**Present:**
+**Present:** Alle
 
 **Summary:** 
+Aftalt næste møde - for at arbejde på TA og færdiggørelse af inceptionsdokumentet.
+Evaluerede gruppearbejdet - og blev enig om: 
+> Mindre Tant og fjas
+> Bedre til at lade hinanden snakke
 
 **Agenda for next group meeting:** 
-*   
+* Aftalt næste møde d. 15/10 kl.9 
 
 ***
 
