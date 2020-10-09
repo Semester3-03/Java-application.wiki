@@ -58,7 +58,7 @@ Arbejde på review af gruppe 4.
 Snakkede om hvordan vi vil benytte Docker - microservices architecture.   
 Snakkede om det tilsendte review fra gruppe 4.  
 Tilpassede inceptionsdokument ud fra review af grupperne og vejleder.  
-Afholdt review møde med gruppe 4 - kl. 13:35. 
+Afholdt review møde med gruppe 4 - kl. 14.  
 
 **Agenda for next group meeting:** 
 * Aftalt næste møde d. 15/10 kl.9 
