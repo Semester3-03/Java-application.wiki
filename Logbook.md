@@ -101,6 +101,7 @@ Evaluerede gruppearbejdet - og blev enig om:
 * Bedre til at lade hinanden snakke
 Arbejde på review af gruppe 4.
 Snakkede om hvordan vi vil benytte Docker - microservices architecture. 
+Snakkede om det tilsendte review fra gruppe 3.
 
 **Agenda for next group meeting:** 
 * Aftalt næste møde d. 15/10 kl.9 
