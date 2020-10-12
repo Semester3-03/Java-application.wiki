@@ -11,7 +11,7 @@
 ***
 
 # Summary of group meeting on 12/10 - 2020
-**Time:** kl.9 - kl.
+**Time:** kl.9 - kl. 10
 
 **Present:** Alle
 (Lise mødte kl.9:15)
