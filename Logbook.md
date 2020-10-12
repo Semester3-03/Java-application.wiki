@@ -16,7 +16,7 @@
 **Present:** Alle
 (Lise mødte kl.9:15)
 
-**Summary:** 
+**Summary:**   
 Arbejde på ICPS afleveringen til den 4. november.   
 
 **Agenda for next group meeting:** 
