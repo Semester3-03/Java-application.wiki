@@ -10,6 +10,20 @@
 
 ***
 
+# Summary of group meeting on 12/10 - 2020
+**Time:** kl.9 - kl.
+
+**Present:** Alle
+(Lise mødte kl.9:15)
+
+**Summary:** 
+Arbejde på ICPS afleveringen til den 4. november.   
+
+**Agenda for next group meeting:** 
+*   
+
+***
+
 # Summary of group meeting on 9/10 - 2020
 **Time:** kl.8:30 - kl.15
 
