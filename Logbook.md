@@ -18,6 +18,7 @@
 
 **Summary:**   
 Arbejde på ICPS afleveringen til den 4. november.   
+Afleverede inceptionsdoukumentet.     
 
 **Agenda for next group meeting:** 
 *   
