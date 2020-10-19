@@ -18,7 +18,7 @@
 **Summary:**  
 Arbejde med planlægningen af første sprint - blev opsat på ZenHub.  
 Snakkede om hvilken database, som vi skulle arbejde med, så kom vi frem til at arbejde med en relationel database.
-Oplæg fra Laust og Kas omkring GitHub og ZenHub.  
+Oplæg fra Laust og Kas omkring GitHub og ZenHub.    
 _Naming Convention: https://namingconvention.org/git/_  
 
 Arbejde på Verb/Noun - analyse.   
