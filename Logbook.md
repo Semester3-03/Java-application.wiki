@@ -17,6 +17,7 @@
 
 **Summary:**  
 Arbejde med planlægningen af første sprint.  
+Snakkede om hvilken database, som vi skulle arbejde med, så kom vi frem til at arbejde med en relationel database.
 
 
 **Agenda for next group meeting:** 
