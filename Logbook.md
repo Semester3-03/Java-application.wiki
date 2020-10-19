@@ -16,6 +16,7 @@
 **Present:** Alle
 
 **Summary:**  
+Arbejde med sprintplanlægning.  
 
 
 **Agenda for next group meeting:** 
