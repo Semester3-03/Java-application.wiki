@@ -10,6 +10,19 @@
 
 ***
 
+# Summary of group meeting on 19/10 - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:** Alle
+
+**Summary:**  
+
+
+**Agenda for next group meeting:** 
+*   
+
+***
+
 # Summary of group meeting on 12/10 - 2020
 **Time:** kl.9 - kl. 10
 
