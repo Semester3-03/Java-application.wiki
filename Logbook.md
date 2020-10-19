@@ -21,8 +21,8 @@ Snakkede om hvilken database, som vi skulle arbejde med, så kom vi frem til at 
 Oplæg fra Laust og Kas omkring GitHub og ZenHub.    
 _Naming Convention: https://namingconvention.org/git/_  
 
-Arbejde på Verb/Noun analyse og færdiggjorde den.   
 Arbejde og færdiggjorde use cases(detaljerede) og use case diagram(detaljerede).   
+Arbejde på Verb/Noun analyse og færdiggjorde den.   
 
 **Agenda for next group meeting:** 
 *   
