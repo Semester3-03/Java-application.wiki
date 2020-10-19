@@ -19,7 +19,8 @@
 Arbejde med planlægningen af første sprint.  
 Snakkede om hvilken database, som vi skulle arbejde med, så kom vi frem til at arbejde med en relationel database.
 Oplæg fra Laust og Kas omkring GitHub og ZenHub.  
-_Naming Convention: https://namingconvention.org/git/ _
+_Naming Convention: https://namingconvention.org/git/_  
+
 
 **Agenda for next group meeting:** 
 *   
