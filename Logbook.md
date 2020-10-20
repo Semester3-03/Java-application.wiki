@@ -16,11 +16,11 @@
 **Present:** Alle
 
 **Summary:**    
-Arbejdede på domæne model.   
-Arbejdede på dokumentet.   
-
-**Agenda for next group meeting:** 
-*   
+Arbejdede på:
+* Domæne model
+* Analyseklassediagram
+* 
+* Reporten   
 
 ***
 
