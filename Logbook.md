@@ -25,7 +25,6 @@ Arbejdede på:
 
 Blev færdig med:
 * Domæne model
-* 
 
 **Agenda for next group meeting:** 
 * Vejledermøde med Parisa i morgen kl.10
