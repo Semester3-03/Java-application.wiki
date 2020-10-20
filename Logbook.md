@@ -10,6 +10,19 @@
 
 ***
 
+# Summary of group meeting on 20/10 - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:** Alle
+
+**Summary:** 
+
+
+**Agenda for next group meeting:** 
+*   
+
+***
+
 # Summary of group meeting on 19/10 - 2020
 **Time:** kl.8:30 - kl.
 
@@ -22,10 +35,7 @@ Oplæg fra Laust og Kas omkring GitHub og ZenHub.
 _Naming Convention: https://namingconvention.org/git/_  
 
 Arbejde og færdiggjorde use cases(detaljerede) og use case diagram(detaljerede).   
-Arbejde på Verb/Noun analyse og færdiggjorde den.   
-
-**Agenda for next group meeting:** 
-*   
+Arbejde på Verb/Noun analyse og færdiggjorde den.     
 
 ***
 
