@@ -22,6 +22,9 @@ Arbejdede på:
 * 
 * Reporten   
 
+Blev færdig med:
+* Domæne modelen
+
 ***
 
 # Summary of group meeting on 19/10 - 2020
