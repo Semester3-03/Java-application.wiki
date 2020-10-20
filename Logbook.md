@@ -50,7 +50,7 @@ Arbejdede på Verb/Noun analyse og færdiggjorde den.
 (Lise mødte kl.9:15)
 
 **Summary:**   
-Arbejdede på ICPS afleveringen til den 4. november.   
+Arbejdede på ICPS afleveringen part A til den 4. november.   
 Afleverede inceptionsdoukumentet.      
 
 ***
