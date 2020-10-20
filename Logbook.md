@@ -19,11 +19,16 @@
 Arbejdede på:
 * Domæne model
 * Analyseklassediagram
-* 
+* Black box sekvensdiagram
+* Systemfunktionskontrakter
 * Reporten   
 
 Blev færdig med:
-* Domæne modelen
+* Domæne model
+* 
+
+**Agenda for next group meeting:** 
+* Møde med Parisa i morgen kl.10
 
 ***
 
