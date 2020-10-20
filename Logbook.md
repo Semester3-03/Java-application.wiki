@@ -15,7 +15,7 @@
 
 **Present:** Alle
 
-**Summary:** 
+**Summary:**    
 Arbejdede på domæne model.   
 Arbejdede på dokumentet.   
 
