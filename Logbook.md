@@ -16,7 +16,8 @@
 **Present:** Alle
 
 **Summary:** 
-
+Arbejdede på domæne model.   
+Arbejdede på dokumentet.   
 
 **Agenda for next group meeting:** 
 *   
@@ -29,13 +30,13 @@
 **Present:** Alle
 
 **Summary:**  
-Arbejde med planlægningen af første sprint - blev opsat på ZenHub.  
+Arbejdede med planlægningen af første sprint - blev opsat på ZenHub.  
 Snakkede om hvilken database, som vi skulle arbejde med, så kom vi frem til at arbejde med en relationel database.   
 Oplæg fra Laust og Kas omkring GitHub og ZenHub.    
 _Naming Convention: https://namingconvention.org/git/_  
 
-Arbejde og færdiggjorde use cases(detaljerede) og use case diagram(detaljerede).   
-Arbejde på Verb/Noun analyse og færdiggjorde den.     
+Arbejdede og færdiggjorde use cases(detaljerede) og use case diagram(detaljerede).   
+Arbejdede på Verb/Noun analyse og færdiggjorde den.     
 
 ***
 
@@ -46,7 +47,7 @@ Arbejde på Verb/Noun analyse og færdiggjorde den.
 (Lise mødte kl.9:15)
 
 **Summary:**   
-Arbejde på ICPS afleveringen til den 4. november.   
+Arbejdede på ICPS afleveringen til den 4. november.   
 Afleverede inceptionsdoukumentet.      
 
 ***
@@ -71,7 +72,7 @@ Evaluerede gruppearbejdet - og blev enig om:
 * Mindre Tant og fjas
 * Bedre til at lade hinanden snakke
 
-Arbejde på review af gruppe 4.  
+Arbejdede på review af gruppe 4.  
 Snakkede om hvordan vi vil benytte Docker - microservices architecture.   
 Snakkede om det tilsendte review fra gruppe 4.  
 Tilpassede inceptionsdokument ud fra review af grupperne og vejleder.  
