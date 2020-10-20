@@ -28,7 +28,7 @@ Blev færdig med:
 * 
 
 **Agenda for next group meeting:** 
-* Møde med Parisa i morgen kl.10
+* Vejledermøde med Parisa i morgen kl.10
 
 ***
 
