@@ -10,6 +10,22 @@
 
 ***
 
+# Summary of group meeting on 21/10 - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:** Alle (Teis mødte kl.8:40)
+
+**Summary:** 
+Arbejdede videre på:   
+* Systemfunktionskontrakterne
+
+Afholdte vejledermøde med Parisa kl. 10.
+
+Blev færdig med:
+* 
+
+***
+
 # Summary of group meeting on 20/10 - 2020
 **Time:** kl.8:30 - kl.16
 
