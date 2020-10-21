@@ -29,6 +29,7 @@ Aftalte næste vejledermøde: Fredag d.30/10 kl.9.
 Begyndte at arbejde på:  
 * EER diagram
 * Tabel diagram
+* Design klasse diagram
 
 Blev færdig med:
 * Systemfunktionskontrakterne
