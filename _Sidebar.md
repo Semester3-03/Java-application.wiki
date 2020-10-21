@@ -5,4 +5,4 @@
 * [Rapport]("Latex")
 ## To the supervisor
 * [[Logbook|Logbook]]
-* [[Summary and agendas from supervisor meetings|Summary and agendas from supervisor meetings]]
+* [[Summary and agendas|Summary and agendas]]
