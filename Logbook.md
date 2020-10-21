@@ -14,6 +14,7 @@
 **Time:** kl.8:30 - kl.
 
 **Present:** Alle (Teis mødte kl.8:40)
+Teis var til møde fra kl.12:30 - 14.   
 
 **Summary:**   
 Arbejdede videre på:   
