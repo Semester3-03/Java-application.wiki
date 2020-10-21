@@ -13,7 +13,7 @@
 # Summary of group meeting on 21/10 - 2020
 **Time:** kl.8:30 - kl.
 
-**Present:** Alle (Teis mødte kl.8:40)
+**Present:** Alle (Teis mødte kl.8:40)   
 Teis var til møde fra kl.12:30 - 14.   
 
 **Summary:**   
