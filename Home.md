@@ -6,4 +6,4 @@ Fixed documents such as [[Cooperation agreement|Cooperation agreement]] and [[Su
 
 ## The following topics can be accessed here:
 ### [[Logbook|Logbook]]
-### [[Summary and agendas|Summary and agendas]]
+### [[Summary and agendas from supervisor meetings|Summary and agendas from supervisor meetings]]
