@@ -3,7 +3,7 @@
 
 **Present:**
 
-**Summary:** 
+**Summary:**   
 
 **Agenda for next group meeting:** 
 *   
@@ -15,7 +15,7 @@
 
 **Present:** Alle (Teis mødte kl.8:40)
 
-**Summary:** 
+**Summary:**   
 Arbejdede videre på:   
 * Systemfunktionskontrakterne
 
