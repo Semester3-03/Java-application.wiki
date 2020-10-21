@@ -19,9 +19,13 @@
 Arbejdede videre på:   
 * Systemfunktionskontrakterne
 * Analyseklassediagram
+* Rapporten
 
 Afholdte vejledermøde med Parisa kl. 10 - 10:40.   
 Aftalte næste vejledermøde: Fredag d.30/10 kl.9.   
+
+Begyndte at arbejde på:  
+* EER diagram
 
 Blev færdig med:
 * Systemfunktionskontrakterne
@@ -40,7 +44,7 @@ Arbejdede på:
 * Analyseklassediagram
 * Black box sekvensdiagram
 * Systemfunktionskontrakter
-* Reporten   
+* Rapporten   
 
 Blev færdig med:
 * Domæne model
