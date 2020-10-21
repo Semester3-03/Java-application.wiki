@@ -30,6 +30,7 @@ Begyndte at arbejde på:
 Blev færdig med:
 * Systemfunktionskontrakterne
 * Analyseklassediagram
+* Black box sekvensdiagram
 
 ***
 
