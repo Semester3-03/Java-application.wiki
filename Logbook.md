@@ -19,6 +19,7 @@
 Arbejdede videre på:   
 * Systemfunktionskontrakterne
 * Analyseklassediagram
+* White box sekvensdiagram
 * Rapporten
 
 Afholdte vejledermøde med Parisa kl. 10 - 10:40.   
@@ -31,6 +32,7 @@ Blev færdig med:
 * Systemfunktionskontrakterne
 * Analyseklassediagram
 * Black box sekvensdiagram
+* White box sekvensdiagram
 * EER diagram
 
 ***
@@ -46,6 +48,7 @@ Arbejdede på:
 * Analyseklassediagram
 * Black box sekvensdiagram
 * Systemfunktionskontrakter
+* White box sekvensdiagram
 * Rapporten   
 
 Blev færdig med:
