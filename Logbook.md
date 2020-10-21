@@ -19,8 +19,8 @@
 Arbejdede videre på:   
 * Systemfunktionskontrakterne
 
-Afholdte vejledermøde med Parisa kl. 10 - .
-Aftalte næste vejledermøde: Fredag d.30/10 kl.9.
+Afholdte vejledermøde med Parisa kl. 10 - 10:40.   
+Aftalte næste vejledermøde: Fredag d.30/10 kl.9.   
 
 Blev færdig med:
 * 
