@@ -31,6 +31,7 @@ Blev færdig med:
 * Systemfunktionskontrakterne
 * Analyseklassediagram
 * Black box sekvensdiagram
+* EER diagram
 
 ***
 
