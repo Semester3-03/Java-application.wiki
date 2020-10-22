@@ -11,9 +11,9 @@
 ***
 
 # Summary of group meeting on 22/10 - 2020
-**Time:** kl.8:30 - kl.
-Teis gik kl. 15
-Anders gik kl.15:40
+**Time:** kl.8:30 - kl.16  
+Teis gik kl. 15  
+Anders gik kl.15:40  
 
 **Present:** Alle
 
