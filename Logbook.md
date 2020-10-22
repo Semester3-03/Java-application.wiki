@@ -10,6 +10,18 @@
 
 ***
 
+# Summary of group meeting on 22/10 - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:** Alle
+
+**Summary:**   
+Arbejdede videre på:   
+* Design klasse diagram
+
+
+***
+
 # Summary of group meeting on 21/10 - 2020
 **Time:** kl.8:30 - kl.16
 
