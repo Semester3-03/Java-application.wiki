@@ -20,7 +20,7 @@ Anders gik kl.15:40
 **Summary:**   
 Arbejdede videre på:   
 * Design klasse diagram
-* Rapporten
+* Rapporten (Analyse og design)
 
 Blev færdig med:
 * Design klasse diagram
@@ -38,7 +38,7 @@ Arbejdede videre på:
 * Systemfunktionskontrakterne
 * Analyseklassediagram
 * White box sekvensdiagram
-* Rapporten
+* Rapporten (Analyse og design)
 
 Afholdte vejledermøde med Parisa kl. 10 - 10:40.   
 Aftalte næste vejledermøde: Fredag d.30/10 kl.9.   
@@ -70,7 +70,7 @@ Arbejdede på:
 * Black box sekvensdiagram
 * Systemfunktionskontrakter
 * White box sekvensdiagram
-* Rapporten   
+* Rapporten (Analyse og design)  
 
 Blev færdig med:
 * Domæne model
