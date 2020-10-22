@@ -18,6 +18,7 @@
 **Summary:**   
 Arbejdede videre på:   
 * Design klasse diagram
+* Rapporten
 
 Blev færdig med:
 * Design klasse diagram
