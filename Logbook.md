@@ -19,6 +19,8 @@
 Arbejdede videre på:   
 * Design klasse diagram
 
+Blev færdig med:
+* Design klasse diagram
 
 ***
 
