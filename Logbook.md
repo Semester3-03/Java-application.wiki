@@ -18,6 +18,10 @@ Teis var til møde hele dagen.
 
 **Summary:**     
 Fortsatte arbejdet med rapporten (analyse og design).
+Det første sprint blev færdig.
+
+Der blev afholdt et sprint review:
+* Gruppen har fået færdiggjort analyse og design - dog er der stadig nogle enkelte opgaver, som er blevet placeret i icebox, fordi gruppen manglede nået viden for at kunne forklarer problemerne.   
 
 ***
 
