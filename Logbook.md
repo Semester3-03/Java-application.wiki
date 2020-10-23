@@ -16,7 +16,8 @@
 **Present:** Ander, Kas, Laust, Lise og Nichlas.   
 Teis var til møde hele dagen.   
 
-**Summary:**   
+**Summary:**     
+Fortsatte arbejdet med rapporten (analyse og design).
 
 ***
 
