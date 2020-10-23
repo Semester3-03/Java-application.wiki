@@ -11,7 +11,7 @@
 ***
 
 # Summary of group meeting on  - 2020
-**Time:** kl.8:30 - kl.
+**Time:** kl.8:30 - kl.11:45
 
 **Present:** Ander, Kas, Laust, Lise og Nichlas.   
 Teis var til møde hele dagen.   
