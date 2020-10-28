@@ -12,7 +12,7 @@
 ***
 
 # Summary of group meeting on 28/10 - 2020
-**Time:** kl.16:15 - kl.
+**Time:** kl.16:15 - kl.17:45
 
 **Present:** Alle 
 
