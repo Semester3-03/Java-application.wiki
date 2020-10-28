@@ -16,7 +16,8 @@
 **Present:** Alle 
 
 **Summary:**   
-Mødtes for at sætte 'product backlogen' op.
+Mødtes for at sætte 'product backlogen' op.  
+MachineVariable blev fjernet, fordi gruppen benytter Gson (@expose)(MachineVariable blev lavet for at kunne vise data i præsentationslag.)  
 
 ***
 
