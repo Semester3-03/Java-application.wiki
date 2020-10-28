@@ -4,6 +4,7 @@
 **Present:**
 
 **Summary:**   
+(Et sprint indeholder alle tre lag.) 
 
 **Agenda for next group meeting:** 
 *   
@@ -16,10 +17,13 @@
 **Present:** Alle 
 
 **Summary:**   
+Backlog planlægning.   
 Mødtes for at sætte 'product backlogen' op.  
-MachineVariable blev fjernet, fordi gruppen benytter Gson (@expose)(MachineVariable blev lavet for at kunne vise data i præsentationslag.)  
+MachineVariable blev fjernet, fordi gruppen benytter Gson (@expose)(MachineVariable blev lavet for at kunne vise data i præsentationslag.)   
 
-Et sprint indeholder alle tre lag.   
+**Agenda for next group meeting:** 
+* Sprint planlægning 
+* Afstemning angående om sprint indeholder alle tre lag eller "et lag" afgangen. 
 
 ***
 
