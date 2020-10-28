@@ -10,6 +10,16 @@
 
 ***
 
+# Summary of group meeting on 28/10 - 2020
+**Time:** kl.16:15 - kl.
+
+**Present:** Alle 
+
+**Summary:**   
+Mødtes for at sætte 'product backlogen' op for sprint 2.
+
+***
+
 # Summary of group meeting on  - 2020
 **Time:** kl.8:30 - kl.11:45
 
