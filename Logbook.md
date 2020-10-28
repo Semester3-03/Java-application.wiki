@@ -19,6 +19,8 @@
 Mødtes for at sætte 'product backlogen' op.  
 MachineVariable blev fjernet, fordi gruppen benytter Gson (@expose)(MachineVariable blev lavet for at kunne vise data i præsentationslag.)  
 
+Et sprint indeholder alle tre lag.   
+
 ***
 
 # Summary of group meeting on 23/10 - 2020
