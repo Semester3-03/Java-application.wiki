@@ -16,7 +16,7 @@
 **Present:** Alle 
 
 **Summary:**   
-Mødtes for at sætte 'product backlogen' op for sprint 2.
+Mødtes for at sætte 'product backlogen' op.
 
 ***
 
