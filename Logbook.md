@@ -20,7 +20,7 @@ Mødtes for at sætte 'product backlogen' op for sprint 2.
 
 ***
 
-# Summary of group meeting on  - 2020
+# Summary of group meeting on 23/10 - 2020
 **Time:** kl.8:30 - kl.11:45
 
 **Present:** Ander, Kas, Laust, Lise og Nichlas.   
