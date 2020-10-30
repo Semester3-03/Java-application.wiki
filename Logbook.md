@@ -28,6 +28,7 @@ code
 
 **Agenda for next group meeting:** 
 * Aftalt møde mandag d.2/11 kl. 13 for at få lavet ICPS - part B. 
+* Aftalte mød med Parisa d.6/11 kl.10.  
 
 ***
 
