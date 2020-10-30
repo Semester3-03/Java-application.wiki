@@ -13,10 +13,10 @@
 # Summary of group meeting on 30/10 - 2020
 **Time:** kl.8:30 - kl.
 
-**Present:**
+**Present:** Alle
 
 **Summary:**   
-(Et sprint indeholder alle tre lag.) 
+Opdeler issus i alle tre lag - præsentation, domæne og persistensen (Et sprint indeholder alle tre lag.).    
 
 **Agenda for next group meeting:** 
 * Horizontal vs vertical
