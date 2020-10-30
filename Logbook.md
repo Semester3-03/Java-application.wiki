@@ -18,7 +18,7 @@
 **Summary:**   
 Opdeler issus i alle tre lag - præsentation, domæne og persistens (Et sprint indeholder alle tre lag.).    
 Aftalte at pairprogramme og skifte partner efter behov.   
-Planlage sprint 2 ud fra produktbacklogen.   
+Planlage sprint 2 ud fra produktbackloggen.   
 
 
 **Agenda:** 
@@ -42,7 +42,7 @@ code
 
 **Summary:**   
 Backlog planlægning.   
-Mødtes for at sætte 'product backlogen' op.  
+Mødtes for at sætte 'product backloggen' op.  
 MachineVariable blev fjernet, fordi gruppen benytter Gson (@expose)(MachineVariable blev lavet for at kunne vise data i præsentationslag.)   
 
 **Agenda for next group meeting:** 
