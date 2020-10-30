@@ -7,7 +7,12 @@
 (Et sprint indeholder alle tre lag.) 
 
 **Agenda for next group meeting:** 
-*   
+* Horizontal vs vertical
+* Møde med parisa (ikke meget at sige, bare en status)
+* Diskuter issues.
+* Planlæg sprintbacklog
+* Snak om arbejdsfordeling (pair programming eller andet) (Skal man bare tage arbejdsopgaver efter forgodtbefindende, eller skal der være et system)
+code  
 
 ***
 
