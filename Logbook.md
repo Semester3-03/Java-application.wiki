@@ -16,10 +16,13 @@
 **Present:** Alle
 
 **Summary:**   
-Opdeler issus i alle tre lag - præsentation, domæne og persistens (Et sprint indeholder alle tre lag.).    
-Aftalte at pairprogramme og skifte partner efter behov.   
 Planlage sprint 2 ud fra produktbackloggen.   
-
+Opdeler issus i alle tre lag - præsentation, domæne og persistens (Et sprint indeholder alle tre lag.).    
+Aftalte at pairprogramme og skifte partner efter behov. 
+Første opdeling er følgende:
+* Anders og Laust
+* Kas og Teis
+* Lise og Nichlas
 
 **Agenda:** 
 * Horizontal vs vertical
