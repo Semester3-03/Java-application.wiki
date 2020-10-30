@@ -18,6 +18,7 @@
 **Summary:**   
 Opdeler issus i alle tre lag - præsentation, domæne og persistens (Et sprint indeholder alle tre lag.).    
 Aftalte at pairprogramme og skifte partner efter behov.   
+Planlage sprint 2 ud fra produktbacklogen.   
 
 
 **Agenda:** 
