@@ -16,7 +16,9 @@
 **Present:** Alle
 
 **Summary:**   
-Opdeler issus i alle tre lag - præsentation, domæne og persistensen (Et sprint indeholder alle tre lag.).    
+Opdeler issus i alle tre lag - præsentation, domæne og persistens (Et sprint indeholder alle tre lag.).    
+Aftalte at pairprogramme og skifte partner efter behov.   
+
 
 **Agenda:** 
 * Horizontal vs vertical
