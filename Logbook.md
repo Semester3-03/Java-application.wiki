@@ -4,6 +4,18 @@
 **Present:**
 
 **Summary:**   
+
+**Agenda for next group meeting:** 
+* 
+
+***
+
+# Summary of group meeting on 30/10 - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:**
+
+**Summary:**   
 (Et sprint indeholder alle tre lag.) 
 
 **Agenda for next group meeting:** 
