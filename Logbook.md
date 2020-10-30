@@ -18,13 +18,16 @@
 **Summary:**   
 Opdeler issus i alle tre lag - præsentation, domæne og persistensen (Et sprint indeholder alle tre lag.).    
 
-**Agenda for next group meeting:** 
+**Agenda:** 
 * Horizontal vs vertical
 * Møde med parisa (ikke meget at sige, bare en status)
 * Diskuter issues.
 * Planlæg sprintbacklog
 * Snak om arbejdsfordeling (pair programming eller andet) (Skal man bare tage arbejdsopgaver efter forgodtbefindende, eller skal der være et system)
 code  
+
+**Agenda for next group meeting:** 
+* Aftalt møde mandag d.2/11 kl. 13 for at få lavet ICPS - part B. 
 
 ***
 
