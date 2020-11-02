@@ -10,6 +10,15 @@
 
 ***
 
+# Summary of group meeting on 2/11 - 2020
+**Time:** kl.13 - kl.
+
+**Present:** Alle
+
+**Summary:**   
+Arbejdede på ICPS - part B.
+***
+
 # Summary of group meeting on 30/10 - 2020
 **Time:** kl.8:30 - kl.16
 
