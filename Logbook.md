@@ -10,6 +10,15 @@
 
 ***
 
+# Summary of group meeting on 6/11 - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:** Alle 
+
+**Summary:**   
+
+***
+
 # Summary of group meeting on 2/11 - 2020
 **Time:** kl.13 - kl.15:30
 
