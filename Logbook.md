@@ -15,8 +15,10 @@
 
 **Present:** Alle 
 
-**Summary:**   
-
+**Summary:**  
+Placering af: 
+* Front end (Webside) - gemmes i en under mappe til nuværende projekt, i samme repo.
+* Back end (database) - en SQL fil laves og gemmes i en mappe for sig selv i samme repo.
 ***
 
 # Summary of group meeting on 2/11 - 2020
