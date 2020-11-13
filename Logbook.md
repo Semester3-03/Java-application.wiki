@@ -27,6 +27,8 @@ Output: totalproducts (-defectProduct).
 Vejledermøde med Parisa kl.9 på næste fredag d. 20/11.   
 Aftalte at lave et mock-up til at næste vejledermøde.   
 
+Bookede simulateren torsdag d. 19/11 fra kl. 12-14.  
+
 ***
 
 # Summary of group meeting on 11/11 - 2020
