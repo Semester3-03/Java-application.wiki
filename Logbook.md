@@ -17,9 +17,8 @@
 Teis kom forsent (mødte 5 min. efter).   
 
 **Summary:**   
+Kiggede på pull requests.   
 
-**Agenda for next group meeting:** 
-* 
 
 ***
 
