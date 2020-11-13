@@ -29,6 +29,8 @@ Fik lavet et presentations mock-up til at næste vejledermøde.
 
 Bookede simulateren torsdag d. 19/11 fra kl. 12-14.  
 
+Arbejdede videre på projektet.   
+
 ***
 
 # Summary of group meeting on 11/11 - 2020
