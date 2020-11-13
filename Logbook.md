@@ -21,8 +21,10 @@ Kiggede på pull requests.
 Vejlermøde med Parisa kl.9.    
 
 For error function.  
-Input: speed, products, beertype
-Output: 
+Input: speed, products, beertype.  
+Output:    
+
+Vejledermøde med Parisa kl.9 på næste fredag d. 20/11.   
 
 ***
 
