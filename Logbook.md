@@ -11,7 +11,7 @@
 ***
 
 # Summary of group meeting on 13/11 - 2020
-**Time:** kl.8:30 - kl.
+**Time:** kl.8:30 - kl.16
 
 **Present:** Alle   
 Teis kom forsent (mødte 5 min. efter).   
