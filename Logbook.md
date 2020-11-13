@@ -1,6 +1,18 @@
 # Summary of group meeting on  - 2020
 **Time:** kl.8:30 - kl.
 
+**Present:**   
+
+**Summary:**   
+
+**Agenda for next group meeting:** 
+* 
+
+***
+
+# Summary of group meeting on 13/11 - 2020
+**Time:** kl.8:30 - kl.
+
 **Present:** Alle   
 Teis kom forsent (mødte 5 min. efter).   
 
