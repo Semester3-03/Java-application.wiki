@@ -18,7 +18,22 @@ Teis kom forsent (mødte 5 min. efter).
 
 **Summary:**   
 Kiggede på pull requests.   
+Vejlermøde med Parisa kl.9.    
 
+For error function.  
+Input: speed, products, beertype
+Output: 
+
+***
+
+# Summary of group meeting on 11/11 - 2020
+**Time:** kl.13:15 - kl.14
+
+**Present:**  Alle 
+
+**Summary:**   
+Lavede evaulering af semesteret.   
+Anders tager til mødet på fredag kl.10-10:10.   
 
 ***
 
