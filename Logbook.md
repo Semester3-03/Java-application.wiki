@@ -1,12 +1,23 @@
 # Summary of group meeting on  - 2020
 **Time:** kl.8:30 - kl.
 
-**Present:**
+**Present:** Alle   
+Teis kom forsent (mødte 5 min. efter).   
 
 **Summary:**   
 
 **Agenda for next group meeting:** 
 * 
+
+***
+
+# Summary of group meeting on 9/11 - 2020
+**Time:** kl.12 - kl.15
+
+**Present:** Alle (undtagen Anders)
+
+**Summary:**   
+Kiggede på hipernate og arbejde videre på projektet.
 
 ***
 
