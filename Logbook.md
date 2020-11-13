@@ -25,6 +25,7 @@ Input: speed, products, beertype.
 Output:    
 
 Vejledermøde med Parisa kl.9 på næste fredag d. 20/11.   
+Aftalte at lave et mock-up til at næste vejledermøde.   
 
 ***
 
