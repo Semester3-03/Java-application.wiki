@@ -6,7 +6,10 @@
 **Summary:**   
 
 **Agenda for next group meeting:** 
-* 
+* Figure out how far along we are.
+* Discuss if we have the time for implementing both PDF and dashboard batch report.
+* Where our focus should be this week.
+* What do we want feedback on and what do we need to write for the draft
 
 ***
 
