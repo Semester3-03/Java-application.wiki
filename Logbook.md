@@ -6,10 +6,29 @@
 **Summary:**   
 
 **Agenda for next group meeting:** 
+* 
+
+***
+
+# Summary of group meeting on 19/11 - 2020
+**Time:** kl.12 - kl.14
+
+**Present:** Alle
+
+**Summary:**  
+Arbejde med simulatoren for at teste programmet (https://docs.google.com/document/d/1pMkVQSx8wMCtdRlP04csOPicpdx56tbPPJs5_jWEu7I/edit).   
+    
+Snakkede om:     
+* SKAL ikke lave et dashboard, derfor kan det godt vente, da vi kan lave en PDF (Evt. til 3 sprint).
+* Implementer kun dashboard, HVIS vi har mere tid, ellers er det ikke nødvendigt.
+* Batch skal prioriteres - Vi skal kunne skrive til batch.  
+  
+
+**Agenda for next group meeting:** 
 * Figure out how far along we are.
 * Discuss if we have the time for implementing both PDF and dashboard batch report.
 * Where our focus should be this week.
-* What do we want feedback on and what do we need to write for the draft
+* What do we want feedback on and what do we need to write for the draft.
 
 ***
 
