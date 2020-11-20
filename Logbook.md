@@ -24,6 +24,8 @@ Møde med Parisa fra kl.9-9:25.
 Dannede overblik over manglende issues og arbejdede videre med koden(lukkede nogle issues).   
 Vi fokuserede på at få færdiggjort koden før, vi begyndte på at skrive på rapporten.   
 
+Display live data: benytter long polling.   
+
 ***
 
 # Summary of group meeting on 19/11 - 2020
