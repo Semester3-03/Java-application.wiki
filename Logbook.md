@@ -10,6 +10,21 @@
 
 ***
 
+# Summary of group meeting on 20/11 - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:** Alle   
+
+**Summary:**   
+Møde med Parisa fra kl.9-9:30.   
+* Draft: Er til for at sikre, at vi er på rette vej.   
+-> Lav et resume af det, som vi allerede har.       
+-> Færdiggør så meget som muligt.    
+
+
+
+***
+
 # Summary of group meeting on 19/11 - 2020
 **Time:** kl.12 - kl.14
 
