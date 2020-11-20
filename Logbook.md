@@ -16,12 +16,13 @@
 **Present:** Alle   
 
 **Summary:**   
-Møde med Parisa fra kl.9-9:30.   
+Møde med Parisa fra kl.9-9:25.   
 * Draft: Er til for at sikre, at vi er på rette vej.   
 -> Lav et resume af det, som vi allerede har.       
 -> Færdiggør så meget som muligt.    
 
-
+Dannede overblik over manglende issues og arbejdede videre med koden(lukkede nogle issues).   
+Vi fokuserede på at få færdiggjort koden før, vi begyndte på at skrive på rapporten.   
 
 ***
 
