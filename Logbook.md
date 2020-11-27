@@ -39,9 +39,6 @@ I rapporten:
 * Eksamen: Eksamensdagen kommer indenfor den næste uge (uge 49).
 * Eksamen Vejleder spørg Eun-Young om det er fysisk eller digitalt fremmøde?
 
-
-
-
 ***
 
 # Summary of group meeting on 20/11 - 2020
@@ -58,7 +55,7 @@ Møde med Parisa fra kl.9-9:25.
 Dannede overblik over manglende issues og arbejdede videre med koden(lukkede nogle issues).   
 Vi fokuserede på at få færdiggjort koden før, vi begyndte på at skrive på rapporten.   
 
-Display live data: benytter long polling.   
+Display live data: benytter web sockets stedet for long polling.   
 
 ***
 
