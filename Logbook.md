@@ -11,7 +11,7 @@
 ***
 
 # Summary of group meeting on 27/11 - 2020
-**Time:** kl.8:30 - kl.
+**Time:** kl.8:30 - kl.16
 
 **Present:** Alle   
 
