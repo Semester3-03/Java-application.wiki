@@ -18,7 +18,7 @@
 **Summary:**   
 Kiggede på feedback fra ICPS første TA.   
 
-Aftalt, hvornår vi arbejde på ICPS TA 2: D. 
+Aftalt, hvornår vi arbejde på ICPS TA 2: Mandag d. 30/11 kl.13
 
 Arbejdsplan for i dag:   
 * Færdiggøre sprint
