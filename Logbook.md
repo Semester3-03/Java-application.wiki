@@ -26,6 +26,14 @@ Arbejdsplan for i dag:
 * Afslutte det i gangværende arbejde
 * Finde ud af, hvad vi gerne vil have feddback på, angående reporten
 * Arbejde på report draft 
+* Næste sprint
+
+Møde med vejleder (kl.9 - 9:):
+* Skal kun være tilknyttet til simulatoren på computeren, ikke maskinen.
+* Spurgte om at få ekstra tid til projektet (en ekstra uge/skubbe den til fredag).
+* Eksamen: Gruppepræsentation - demo (kan være en video eller præsentere live til eksamen). Vejleder anbefaler at lave en demo video og præsenterer den live. 
+* Eksamen: Eksamensdagen kommer indenfor den næste uge (uge 49).
+* Eksamen Vejleder spørg Eun-Young om det er fysisk eller digitalt fremmøde?
 
 
 
