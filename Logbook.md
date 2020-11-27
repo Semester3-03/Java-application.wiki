@@ -28,7 +28,9 @@ Arbejdsplan for i dag:
 * Arbejde på report draft 
 * Næste sprint
 
-
+I rapporten:
+* Design og implementering (Vigtigt: API, hjemmeside og meget lidt backend)
+* Architecture
 
 **Møde med vejleder (kl.9 - 9:15)**:
 * Skal kun være tilknyttet til simulatoren på computeren, ikke maskinen.
