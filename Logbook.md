@@ -10,6 +10,28 @@
 
 ***
 
+# Summary of group meeting on 27/11 - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:** Alle   
+
+**Summary:**   
+Kiggede på feedback fra ICPS første TA.   
+
+Aftalt, hvornår vi arbejde på ICPS TA 2: D. 
+
+Arbejdsplan for i dag:   
+* Færdiggøre sprint
+* Review af sprint
+* Afslutte det i gangværende arbejde
+* Finde ud af, hvad vi gerne vil have feddback på, angående reporten
+* Arbejde på report draft 
+
+
+
+
+***
+
 # Summary of group meeting on 20/11 - 2020
 **Time:** kl.8:30 - kl.16
 
