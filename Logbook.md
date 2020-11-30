@@ -10,6 +10,16 @@
 
 ***
 
+# Summary of group meeting on 30/11 - 2020
+**Time:** kl.13 - kl.
+
+**Present:** Alle   
+
+**Summary:**   
+Arbejdede på ICPS - TA2 til d. 9/12
+
+***
+
 # Summary of group meeting on 27/11 - 2020
 **Time:** kl.8:30 - kl.16
 
