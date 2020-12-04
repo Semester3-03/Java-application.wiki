@@ -10,10 +10,10 @@
 
 ***
 
-# Summary of group meeting on  - 2020
+# Summary of group meeting on 4/12 - 2020
 **Time:** kl.8:30 - kl.
 
-**Present:**   
+**Present:** Alle   
 
 **Summary:**    
 
