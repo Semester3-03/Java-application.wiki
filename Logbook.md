@@ -30,9 +30,15 @@ Dog, søger vi på batch id i stedet for at søge på timestamp, hvilket er en b
 
 Hvis vi vil tilføje mere:    
 - Plan the production of batches.
-- Containerize kunne være guld til rapporten (using docker) (snakke om microservices).
+- Containerization kunne være guld til rapporten (using docker) (snakke om microservices).
 
+Møde med Parisa fra kl.9 - 9:45 
+Values for OEE calculation:   
+- machine speed: 200 (The machine is running at max speed)
+- to produce: 100
+- defect products: 3
 
+Video at the exam: Vejleder ønsker stadig en video til eksamen (maskinen vil ikke være i eksamenslokalet).    
 
 ***
 
