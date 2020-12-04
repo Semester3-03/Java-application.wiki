@@ -32,7 +32,7 @@ Hvis vi vil tilføje mere:
 - Plan the production of batches.
 - Containerization kunne være guld til rapporten (using docker) (snakke om microservices).
 
-Møde med Parisa fra kl.9 - 9:45 
+Møde med Parisa fra kl.9 - 9:45   
 Values for OEE calculation:   
 - machine speed: 200 (The machine is running at max speed)
 - to produce: 100
