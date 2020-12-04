@@ -26,7 +26,7 @@
 **Present:** Alle   
 
 **Summary:**   
-Arbejdede på ICPS - TA2 til d. 9/12
+Arbejdede på ICPS - TA2 til d. 9/12 - og blev færdige.
 
 ***
 
