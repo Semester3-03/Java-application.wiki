@@ -16,6 +16,12 @@
 **Present:** Alle   
 
 **Summary:**    
+plan for i dag:
+- Merger det sidste ind i develop branchen
+- Merger fra develop til master branchen
+- Fjerne linjer, hvis de ikke benyttes
+- Færdig
+
 
 
 ***
