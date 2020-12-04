@@ -10,8 +10,18 @@
 
 ***
 
+# Summary of group meeting on  - 2020
+**Time:** kl.8:30 - kl.
+
+**Present:**   
+
+**Summary:**    
+
+
+***
+
 # Summary of group meeting on 30/11 - 2020
-**Time:** kl.13 - kl.
+**Time:** kl.13 - kl.17
 
 **Present:** Alle   
 
