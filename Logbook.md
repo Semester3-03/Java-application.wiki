@@ -20,8 +20,17 @@ plan for i dag:
 - Merger det sidste ind i develop branchen
 - Merger fra develop til master branchen
 - Fjerne linjer, hvis de ikke benyttes
-- Færdig
+- Skal der tilføjes mere til koden?
+- Rapport
 
+Produktet(koden) overholder kravene. 
+Dog, søger vi på batch id i stedet for at søge på timestamp, hvilket er en bedre løsning. 
+- ISA88 mangler at bleve skrevet
+- Optimeringen (ift. the optimal speed) skal vi lige spørge vores vejleder omkring.
+
+Hvis vi vil tilføje mere: 
+- Plan the production of batches.
+- Containerize kunne være guld til rapporten (using docker) (snakke om microservices).
 
 
 ***
