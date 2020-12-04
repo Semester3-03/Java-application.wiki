@@ -31,6 +31,7 @@ Dog, søger vi på batch id i stedet for at søge på timestamp, hvilket er en b
 Hvis vi vil tilføje mere:    
 - Plan the production of batches.
 - Containerization kunne være guld til rapporten (using docker) (snakke om microservices).
+- En maintanance bar.    
 
 Møde med Parisa fra kl.9 - 9:45   
 Values for OEE calculation:   
