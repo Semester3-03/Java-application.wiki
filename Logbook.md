@@ -41,7 +41,13 @@ Values for OEE calculation:
 - to produce: 100
 - defect products: 3
 
-Video at the exam: Vejleder ønsker stadig en video til eksamen (maskinen vil ikke være i eksamenslokalet).    
+Video at the exam: Vejleder ønsker stadig en video til eksamen (maskinen vil ikke være i eksamenslokalet).   
+
+Sidste sprint (sprint 3) - Daily scrum (måske endda to gange daglig):    
+- Test med maskinen på SDU
+- Error function
+- Docker image for microservices
+- Pakke diagram
 
 ***
 
