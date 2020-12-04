@@ -33,6 +33,7 @@ Hvis vi vil tilføje mere:
 - Containerize kunne være guld til rapporten (using docker) (snakke om microservices).
 
 
+
 ***
 
 # Summary of group meeting on 30/11 - 2020
