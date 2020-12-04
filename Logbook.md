@@ -49,6 +49,11 @@ Sidste sprint (sprint 3) - Daily scrum (måske endda to gange daglig):
 - Docker image for microservices
 - Pakke diagram
 
+**Agenda for next group meeting:** 
+* Hvordan vil vi præsenterer på onsdag?
+* Øve fremlæggelse
+* Snakke om mulige spørgsmål
+
 ***
 
 # Summary of group meeting on 30/11 - 2020
