@@ -10,6 +10,16 @@
 
 ***
 
+# Summary of group meeting on 5/12 - 2020
+**Time:** kl.12 - kl.
+
+**Present:** Alle   
+
+**Summary:**   
+
+
+***
+
 # Summary of group meeting on 4/12 - 2020
 **Time:** kl.8:30 - kl.
 
