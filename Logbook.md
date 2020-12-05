@@ -11,7 +11,7 @@
 ***
 
 # Summary of group meeting on 5/12 - 2020
-**Time:** kl.12 - kl.14:30
+**Time:** kl.12 - kl.14:20
 
 **Present:** Alle   
 
