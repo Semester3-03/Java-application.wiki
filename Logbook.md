@@ -22,6 +22,8 @@ Fortæller om:
 Part A - Kas, Teis og Anders.  
 Part B - Lise, Nichlas og Laust.   
 
+**Next group meeting:** Mandag kl. 10:30.  
+
 ***
 
 # Summary of group meeting on 4/12 - 2020
