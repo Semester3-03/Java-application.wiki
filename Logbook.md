@@ -17,7 +17,7 @@
 
 **Summary:**   
 Arbejde med ICPS fremlæggelse til d. 9/12.   
-På onsdag køres hele præsentation på en computer:    
+På onsdag køres hele præsentation på en computer: Laust    
 Fortæller om:    
 Part A - Kas, Teis og Anders.  
 Part B - Lise, Nichlas og Laust.   
