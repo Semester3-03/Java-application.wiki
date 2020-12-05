@@ -11,7 +11,7 @@
 ***
 
 # Summary of group meeting on 5/12 - 2020
-**Time:** kl.12 - kl.
+**Time:** kl.12 - kl.14:30
 
 **Present:** Alle   
 
@@ -22,7 +22,7 @@ Fortæller om:
 Part A - Kas, Teis og Anders.  
 Part B - Lise, Nichlas og Laust.   
 
-**Next group meeting:** Mandag kl. 10:30.  
+**Next group meeting:** Mandag d. 7/12 kl. 10:30.  
 
 ***
 
