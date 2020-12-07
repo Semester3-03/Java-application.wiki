@@ -11,7 +11,7 @@
 ***
 
 # Summary of group meeting on 7/12 - 2020
-**Time:** kl. 12 - kl.
+**Time:** kl. 12 
 
 **Present:** Alle   
 
