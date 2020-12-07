@@ -19,11 +19,11 @@
 Gruppen så pressemødet kl.12 først og påbegyndte arbejdet efterfølgende.
    
 Hvad skal testen og hvordan?   
-- Kører simulationen: også igennem docker (for at køre på flere maskiner).
+- Kører simulationen: også igennem docker (for at kunne køre programmet på flere maskiner).
 
 Hvem skal tage over på SDU og teste?    
 
-- Containerize systemet: 
+Containerize systemet.
 
 ***
 
