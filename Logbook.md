@@ -10,6 +10,23 @@
 
 ***
 
+# Summary of group meeting on 7/12 - 2020
+**Time:** kl. 12 - kl.
+
+**Present:** Alle   
+
+**Summary:**
+Gruppen så pressemødet kl.12 først og påbegyndte arbejdet efterfølgende.
+   
+Hvad skal testen og hvordan?   
+- Kører simulationen: også igennem docker (for at køre på flere maskiner).
+
+Hvem skal tage over på SDU og teste?    
+
+- Containerize systemet: 
+
+***
+
 # Summary of group meeting on 5/12 - 2020
 **Time:** kl.12 - kl.14:20
 
