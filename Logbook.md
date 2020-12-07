@@ -19,11 +19,16 @@
 Gruppen så pressemødet kl.12 først og påbegyndte arbejdet efterfølgende.
    
 Hvad skal testen og hvordan?   
-- Kører simulationen: også igennem docker (for at kunne køre programmet på flere maskiner).
+- Kører simulationen: også igennem docker (for at kunne køre programmet på flere maskiner)
+- Systemet kan kører med maskinen
+- Kører en batch (og lave en batch rapport)
 
-Hvem skal tage over på SDU og teste?    
+Hvem skal tage over på SDU og teste? Laust og Kas   
 
 Containerize systemet.
+
+EFTER NYTÅR:
+Laves en video til præsentationen.
 
 ***
 
