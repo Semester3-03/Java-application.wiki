@@ -27,6 +27,12 @@ Hvem skal tage over på SDU og teste? Laust og Kas
 
 Containerize systemet.
 
+Der blev afholdt scrum stand-up.
+
+**Agenda for next group meeting:** 
+* Stand-up kl.8 
+* Arbejde ude på SDU (Laust og Kas) kl.11-13
+
 EFTER NYTÅR:
 Laves en video til præsentationen.
 
