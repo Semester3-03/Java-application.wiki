@@ -14,7 +14,7 @@
 **Present:** Alle   
 
 **Summary:**   
-Der blev afholdt daily stand-up.  
+Der blev afholdt daily stand-up: kl.8 og kl. 14.  
 
 Snakkede om optimeringen.  
 
