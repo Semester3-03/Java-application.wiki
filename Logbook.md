@@ -4,9 +4,25 @@
 **Present:**   
 
 **Summary:**   
+Der blev afholdt daily stand-up.  
 
-**Agenda for next group meeting:** 
-* 
+Snakkede om optimeringen.  
+
+Ift. "class diagram" - viser (den primære) relationen mellem f.eks. machine og brewMes, sker via variablen machines.  
+
+***
+
+# Summary of group meeting on 8/12 - 2020
+**Time:** kl.8 - kl.
+
+**Present:** Alle   
+
+**Summary:**   
+Der blev afholdt daily stand-up.  
+
+Snakkede om optimeringen.  
+
+Ift. "class diagram" - viser (den primære) relationen mellem f.eks. machine og brewMes, sker via variablen machines.  
 
 ***
 
