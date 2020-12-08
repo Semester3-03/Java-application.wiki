@@ -1,5 +1,5 @@
-# Summary of group meeting on  - 2020
-**Time:** kl.8:30 - kl.
+# Summary of group meeting on 9/12 - 2020
+**Time:** kl.8 - kl.
 
 **Present:**   
 
@@ -9,7 +9,7 @@
 ***
 
 # Summary of group meeting on 8/12 - 2020
-**Time:** kl.8 - kl.
+**Time:** kl.8 - kl.16:20
 
 **Present:** Alle   
 
