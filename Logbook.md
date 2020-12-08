@@ -15,10 +15,9 @@
 
 **Summary:**   
 Der blev afholdt daily stand-up: kl.8 og kl. 14.  
-
 Snakkede om optimeringen.  
-
 Ift. "class diagram" - viser (den primære) relationen mellem f.eks. machine og brewMes, sker via variablen machines.  
+Gennemgik ICPS fremlæggelse d. 9/12
 
 ***
 
