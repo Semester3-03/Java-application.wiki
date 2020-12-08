@@ -4,11 +4,7 @@
 **Present:**   
 
 **Summary:**   
-Der blev afholdt daily stand-up.  
 
-Snakkede om optimeringen.  
-
-Ift. "class diagram" - viser (den primære) relationen mellem f.eks. machine og brewMes, sker via variablen machines.  
 
 ***
 
