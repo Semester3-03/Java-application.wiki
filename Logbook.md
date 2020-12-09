@@ -1,9 +1,20 @@
-# Summary of group meeting on 9/12 - 2020
+# Summary of group meeting on **/12 - 2020
 **Time:** kl.8 - kl.
 
 **Present:**   
 
 **Summary:**   
+
+
+***
+
+# Summary of group meeting on 9/12 - 2020
+**Time:** kl.8 - kl.
+
+**Present:** Alle   
+
+**Summary:**   
+Startede med ICPS fremlæggelse kl.8:15 - 8:30.    
 
 
 ***
