@@ -15,7 +15,7 @@
 
 **Summary:**   
 Startede med ICPS fremlæggelse kl.8:15 - 8:30.    
-Afholdt Stand-up kl.8:35 
+Afholdt Stand-up kl.8:35 og fortsatte derefter med at skrive på rapporten.   
 
 
 ***
