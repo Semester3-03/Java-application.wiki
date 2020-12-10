@@ -20,6 +20,7 @@ Mødet med vejleder blev rullet til kl.13 d. 11/12.
 Gruppen har placeret "Brewing machine" som sekundær aktør, fordi vi ikke direkte snakker til SCADA' en - i Use Case diagrammet.   
 Gruppen har implementeret en kombination mellem MES/SCADA og derved ikke et HMI.    
 HMI defineres af gruppen, som et visuelt interfaces der er placeret "direkte" på maskinen.
+Gruppen læste rapporten igennem hver for sig, og samlede op på kommentarer efterfølgende.   
 ***
 
 # Summary of group meeting on 9/12 - 2020
