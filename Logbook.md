@@ -9,7 +9,7 @@
 ***
 
 # Summary of group meeting on 10/12 - 2020
-**Time:** kl.8 - kl.
+**Time:** kl.8 - kl.16:10
 
 **Present:** Alle   
 
@@ -24,7 +24,7 @@ Gruppen læste rapporten igennem hver for sig, og samlede op på kommentarer eft
 ***
 
 # Summary of group meeting on 9/12 - 2020
-**Time:** kl.8 - kl.
+**Time:** kl.8 - kl.16
 
 **Present:** Alle   
 
