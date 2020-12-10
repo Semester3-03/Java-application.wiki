@@ -17,6 +17,9 @@
 Afholdt stand-up kl. 8:10.   
 Mødet med vejleder blev rullet til kl.13 d. 11/12.   
 
+Gruppen har placeret "Brewing machine" som sekundær aktør, fordi vi ikke direkte snakker til SCADA' en - i Use Case diagrammet.
+Gruppen har implementeret en kombination mellem MES/SCADA og derved ikke et HMI. 
+
 ***
 
 # Summary of group meeting on 9/12 - 2020
@@ -27,8 +30,6 @@ Mødet med vejleder blev rullet til kl.13 d. 11/12.
 **Summary:**   
 Startede med ICPS fremlæggelse kl.8:15 - 8:30.    
 Afholdt Stand-up kl.8:35 og fortsatte derefter med at skrive på rapporten.   
-
-
 ***
 
 # Summary of group meeting on 8/12 - 2020
@@ -41,7 +42,6 @@ Der blev afholdt daily stand-up: kl.8 og kl. 14.
 Snakkede om optimeringen.  
 Ift. "class diagram" - viser (den primære) relationen mellem f.eks. machine og brewMes, sker via variablen machines.  
 Gennemgik ICPS fremlæggelse d. 9/12
-
 ***
 
 # Summary of group meeting on 7/12 - 2020
