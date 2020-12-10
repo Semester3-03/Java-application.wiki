@@ -8,6 +8,17 @@
 
 ***
 
+# Summary of group meeting on 10/12 - 2020
+**Time:** kl.8 - kl.
+
+**Present:** Alle   
+
+**Summary:**   
+Afholdt stand-up kl. 8:10.   
+Mødet med vejleder blev rullet til kl.13 d. 11/12.   
+
+***
+
 # Summary of group meeting on 9/12 - 2020
 **Time:** kl.8 - kl.
 
