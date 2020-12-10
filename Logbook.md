@@ -14,7 +14,7 @@
 **Present:** Alle   
 
 **Summary:**   
-Afholdt stand-up kl. 8:10.   
+Afholdt stand-up kl. 8:10 og igen kl. 14:10.   
 Mødet med vejleder blev rullet til kl.13 d. 11/12.   
 
 Gruppen har placeret "Brewing machine" som sekundær aktør, fordi vi ikke direkte snakker til SCADA' en - i Use Case diagrammet.   
