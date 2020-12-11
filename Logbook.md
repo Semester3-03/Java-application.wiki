@@ -1,4 +1,4 @@
-# Summary of group meeting on **/12 - 2020
+# Summary of group meeting on 12/12 - 2020
 **Time:** kl.8 - kl.
 
 **Present:**   
