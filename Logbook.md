@@ -3,8 +3,7 @@
 
 **Present:**   
 
-**Summary:**   
-Vejledermøde kl.13 
+**Summary:**    
 
 ***
 
@@ -15,7 +14,8 @@ Anders (kl.8:04) og Nichlas (kl.8:11) mødte lidt senere.
 **Present:** Alle   
 
 **Summary:**   
-
+Vejledermøde kl.13 
+Gruppen afholdte stand-up kl.8:15.   
 
 ***
 
