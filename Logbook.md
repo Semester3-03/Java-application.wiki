@@ -16,8 +16,13 @@ Anders (kl.8:04) og Nichlas (kl.8:11) mødte lidt senere.
 **Summary:**   
 Vejledermøde kl.13 
 Gruppen afholdte stand-up kl.8:15.   
-
 Gruppen læste rapporten igennem for at rette og tilføje.
+
+Vejledermøde:
+- optimization with respect to time.
+- before table of contents does not count.
+- references / Bib it COUNTS.
+- The plan for now: presentation will be live (including the Presentation of the video).
 ***
 
 # Summary of group meeting on 10/12 - 2020
