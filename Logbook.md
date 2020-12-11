@@ -10,7 +10,7 @@
 
 # Summary of group meeting on 11/12 - 2020
 **Time:** kl.8 - kl.
-Anders og Nichlas mødte lidt senere.    
+Anders (kl.8:04) og Nichlas (kl.8:11) mødte lidt senere.    
 
 **Present:** Alle   
 
