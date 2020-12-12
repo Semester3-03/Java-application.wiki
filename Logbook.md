@@ -5,7 +5,7 @@
 
 **Summary:**    
 Gruppen afholdte stand-up kl.8:05.    
-ISA88 blev fjernet, da det ikke er et obligatorisk krav.   
+ISA88 blev fjernet, da det ikke er et obligatorisk krav at have med i rapporten.   
 
 ***
 
