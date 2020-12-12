@@ -1,9 +1,10 @@
 # Summary of group meeting on 12/12 - 2020
 **Time:** kl.8 - kl.
 
-**Present:**   
+**Present:** Alle   
 
 **Summary:**    
+Gruppen afholdte stand-up kl.8:05. 
 
 ***
 
