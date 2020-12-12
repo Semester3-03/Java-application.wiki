@@ -6,7 +6,7 @@
 **Summary:**    
 Gruppen afholdte stand-up kl.8:05.    
 ISA88 blev fjernet, da det ikke er et obligatorisk krav at have med i rapporten.   
-
+Gruppen, uden Anders, læste rapporten igennem for at færdiggøre.
 ***
 
 # Summary of group meeting on 11/12 - 2020
