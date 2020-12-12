@@ -4,7 +4,8 @@
 **Present:** Alle   
 
 **Summary:**    
-Gruppen afholdte stand-up kl.8:05. 
+Gruppen afholdte stand-up kl.8:05.    
+ISA88 blev fjernet, da det ikke er et obligatorisk krav.   
 
 ***
 
