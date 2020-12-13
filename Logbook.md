@@ -9,8 +9,8 @@ Gruppen fortsatte med at læse rapporten igennem.
 ***
 
 # Summary of group meeting on 12/12 - 2020
-**Time:** kl.8 - kl.22
-pause mellem kl.17:15 - 20:00
+**Time:** kl.8 - kl.22.  
+pause mellem kl.17:15 - 20:00.  
 **Present:** Alle   
 
 **Summary:**    
