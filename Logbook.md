@@ -7,6 +7,9 @@ Pause mellem kl.17:30 - kl.19:30.
 **Summary:**    
 Gruppen afholdte stand-up kl.8:05.    
 Gruppen fortsatte med at læse rapporten igennem. 
+
+**Aftalte møde d.18/12 kl.12:30 for at evaluere processen.**
+
 ***
 
 # Summary of group meeting on 12/12 - 2020
