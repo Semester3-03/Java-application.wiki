@@ -1,5 +1,6 @@
 # Summary of group meeting on 13/12 - 2020
-**Time:** kl.8 - kl.
+**Time:** kl.8 - kl.   
+Pause mellem kl.17:30 - kl.19:30.  
 
 **Present:** Alle   
 
