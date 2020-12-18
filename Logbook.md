@@ -1,5 +1,17 @@
+# Summary of group meeting on 18/12 - 2020
+**Time:** kl.12:30 - kl.    
+
+**Present:** Alle   
+
+**Summary:**    
+Gruppen mødtes til review af processen og samarbejdet
+
+**Aftalte møde d. for at lave fremlæggelsesvideo**
+
+***
+
 # Summary of group meeting on 13/12 - 2020
-**Time:** kl.8 - kl.   
+**Time:** kl.8 - kl.2   
 Pause mellem kl.17:30 - kl.19:30.  
 
 **Present:** Alle   
