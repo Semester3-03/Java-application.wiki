@@ -1,11 +1,11 @@
 # Summary of group meeting on 18/12 - 2020
-**Time:** kl.10 -   
+**Time:** kl.10 - 15:30
 
 **Present:** Alle   
 
 **Summary:**    
 Gruppen mødtes til at arbejde med rettelser af rapporten og fremlæggelsen til den mundtlige eksamen d.18/01.
-
+**Aftalte at mødes kl. 14 d.17/01 for at gennemgå den endelige fremlæggelse**
 ***
 
 # Summary of group meeting on 18/12 - 2020
