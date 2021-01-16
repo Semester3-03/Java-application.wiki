@@ -4,7 +4,7 @@
 **Present:** Alle   
 
 **Summary:**    
-Gruppen mødtes til at arbejde med fremlæggelsen d.18/01
+Gruppen mødtes til at arbejde med rettelser af rapporten og fremlæggelsen til den mundtlige eksamen d.18/01.
 
 ***
 
