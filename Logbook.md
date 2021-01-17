@@ -5,6 +5,7 @@
 
 **Summary:**    
 Gruppen mødtes for at øve fremlæggelse.   
+**Mødes i morgen kl.8**
 ***
 
 # Summary of group meeting on 16/1 - 2020
