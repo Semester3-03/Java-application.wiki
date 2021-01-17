@@ -1,5 +1,5 @@
 # Summary of group meeting on 16/1 - 2020
-**Time:** kl.14
+**Time:** kl.14 - 15
 
 **Present:** Alle   
 
