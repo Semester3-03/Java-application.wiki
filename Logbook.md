@@ -1,4 +1,13 @@
-# Summary of group meeting on 18/12 - 2020
+# Summary of group meeting on 16/1 - 2020
+**Time:** kl.14
+
+**Present:** Alle   
+
+**Summary:**    
+Gruppen mødtes for at øve fremlæggelse.   
+***
+
+# Summary of group meeting on 16/1 - 2020
 **Time:** kl.10 - 15:30
 
 **Present:** Alle   
