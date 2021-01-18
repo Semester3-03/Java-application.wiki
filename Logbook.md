@@ -1,4 +1,16 @@
-# Summary of group meeting on 16/1 - 2020
+# Summary of group meeting on 18/1 - 2020
+**Time:** kl.18 - 12
+
+**Present:** Alle   
+
+**Summary:**       
+**Eksamen**    
+* Rapporten fik ikke nogen karakter.   
+* Scrum var skrevet meget kort beskrevet(to weak) - det skulle være bedre beskrevet.
+* Figurerne havde for mange fejl - skulle have rettet dem igennem for fejl (kigge bedre på efter figurerne efter implementeringen).
+***
+
+# Summary of group meeting on 17/1 - 2020
 **Time:** kl.14 - 15
 
 **Present:** Alle   
