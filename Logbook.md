@@ -8,6 +8,7 @@
 * Rapporten fik ikke nogen karakter.   
 * Scrum var skrevet meget kort beskrevet(to weak) - det skulle være bedre beskrevet.
 * Figurerne havde for mange fejl - skulle have rettet dem igennem for fejl (kigge bedre på efter figurerne efter implementeringen).
+* Teksten beskriver for meget figurene/diagrammer - ikke reelle handlinger/tanker bag, hvilket teksten burde.
 ***
 
 # Summary of group meeting on 17/1 - 2020
